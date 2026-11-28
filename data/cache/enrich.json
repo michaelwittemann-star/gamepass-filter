@@ -10570,6 +10570,47 @@
    }
   }
  },
+ "9NFZHXPSB473": {
+  "hltb": {
+   "at": "2026-11-28T14:21:00.186774+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 174695,
+    "main": null,
+    "title": "Arkheron",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:00.186056+00:00",
+   "v": {
+    "genres": [
+     "Action Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "arkheron",
+    "title": "Arkheron",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:00.187197+00:00",
+   "v": {
+    "appid": 3333850,
+    "name": "Arkheron",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 24.99,
+    "publisher": "Bonfire Studios",
+    "tags": []
+   }
+  }
+ },
  "9NG06CSMM97P": {
   "hltb": {
    "at": "2026-10-15T13:36:17.101155+00:00",
@@ -16563,7 +16604,7 @@
  },
  "9NRQVQ7ZRM7Z": {
   "hltb": {
-   "at": "2026-11-18T14:07:38.655931+00:00",
+   "at": "2026-11-28T14:21:00.187648+00:00",
    "v": null
   },
   "mc": {
@@ -38158,8 +38199,7 @@
  },
  "BXRB4ZH2GJHK": {
   "hltb": {
-   "at": "2026-11-26T15:27:20.383516+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:00.188210+00:00",
    "v": null
   },
   "mc": {
@@ -40896,8 +40936,7 @@
  },
  "C2HDBXXNXT7R": {
   "hltb": {
-   "at": "2026-11-26T15:27:20.389231+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:02.191288+00:00",
    "v": null
   },
   "mc": {
@@ -41875,8 +41914,7 @@
  },
  "C3QWNCV55VLL": {
   "hltb": {
-   "at": "2026-11-26T15:27:21.965971+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:02.896380+00:00",
    "v": null
   },
   "mc": {
@@ -42661,8 +42699,7 @@
  },
  "C4F7ZHLN6B2J": {
   "hltb": {
-   "at": "2026-11-26T15:27:40.524968+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:03.101486+00:00",
    "v": null
   },
   "mc": {
@@ -43303,8 +43340,7 @@
  },
  "C57L9GR0HHB7": {
   "hltb": {
-   "at": "2026-11-26T15:27:40.600283+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:03.401180+00:00",
    "v": null
   },
   "mc": {
@@ -47551,8 +47587,7 @@
  },
  "luna-B0FLBQL3RQ": {
   "hltb": {
-   "at": "2026-11-26T15:27:42.017871+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:04.129601+00:00",
    "v": null
   },
   "mc": {
@@ -50045,7 +50080,8 @@
  },
  "nf-81509258": {
   "hltb": {
-   "at": "2026-11-18T14:07:44.624772+00:00",
+   "at": "2026-11-28T14:21:13.484838+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -50059,8 +50095,7 @@
  },
  "nf-81516433": {
   "hltb": {
-   "at": "2026-11-26T15:28:25.056177+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:11.222969+00:00",
    "v": null
   },
   "mc": {
@@ -50074,8 +50109,7 @@
  },
  "nf-81517264": {
   "hltb": {
-   "at": "2026-11-26T15:28:46.241393+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:12.873667+00:00",
    "v": null
   },
   "mc": {
@@ -50916,7 +50950,7 @@
  },
  "nf-81597645": {
   "hltb": {
-   "at": "2026-11-18T14:07:43.573394+00:00",
+   "at": "2026-11-28T14:21:10.060388+00:00",
    "v": null
   },
   "mc": {
@@ -51038,7 +51072,7 @@
  },
  "nf-81616396": {
   "hltb": {
-   "at": "2026-11-18T14:07:40.117746+00:00",
+   "at": "2026-11-28T14:21:05.447411+00:00",
    "v": null
   },
   "mc": {
@@ -51084,8 +51118,7 @@
  },
  "nf-81621577": {
   "hltb": {
-   "at": "2026-11-26T15:28:45.242192+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:12.454820+00:00",
    "v": null
   },
   "mc": {
@@ -51099,7 +51132,7 @@
  },
  "nf-81621583": {
   "hltb": {
-   "at": "2026-11-18T14:07:44.454472+00:00",
+   "at": "2026-11-28T14:21:11.731988+00:00",
    "v": null
   },
   "mc": {
@@ -51113,8 +51146,7 @@
  },
  "nf-81622981": {
   "hltb": {
-   "at": "2026-11-26T15:28:24.751497+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:10.580814+00:00",
    "v": null
   },
   "mc": {
@@ -51181,7 +51213,7 @@
  },
  "nf-81629644": {
   "hltb": {
-   "at": "2026-11-18T14:07:43.789341+00:00",
+   "at": "2026-11-28T14:21:10.096443+00:00",
    "v": null
   },
   "mc": {
@@ -51206,8 +51238,7 @@
  },
  "nf-81629756": {
   "hltb": {
-   "at": "2026-11-26T15:28:44.799233+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:12.394323+00:00",
    "v": null
   },
   "mc": {
@@ -51304,7 +51335,7 @@
  },
  "nf-81636736": {
   "hltb": {
-   "at": "2026-11-18T14:07:43.472310+00:00",
+   "at": "2026-11-28T14:21:09.504370+00:00",
    "v": null
   },
   "mc": {
@@ -51394,7 +51425,7 @@
  },
  "nf-81665065": {
   "hltb": {
-   "at": "2026-11-18T14:07:42.622068+00:00",
+   "at": "2026-11-28T14:21:08.842144+00:00",
    "v": null
   },
   "mc": {
@@ -51408,7 +51439,7 @@
  },
  "nf-81665067": {
   "hltb": {
-   "at": "2026-11-18T14:07:42.899224+00:00",
+   "at": "2026-11-28T14:21:08.967917+00:00",
    "v": null
   },
   "mc": {
@@ -51671,7 +51702,7 @@
  },
  "nf-81685070": {
   "hltb": {
-   "at": "2026-11-18T14:07:41.709446+00:00",
+   "at": "2026-11-28T14:21:07.596338+00:00",
    "v": null
   },
   "mc": {
@@ -51685,8 +51716,7 @@
  },
  "nf-81685715": {
   "hltb": {
-   "at": "2026-11-26T15:28:26.303502+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:11.259681+00:00",
    "v": null
   },
   "mc": {
@@ -51762,7 +51792,7 @@
  },
  "nf-81702464": {
   "hltb": {
-   "at": "2026-11-18T14:07:40.979933+00:00",
+   "at": "2026-11-28T14:21:06.576039+00:00",
    "v": null
   },
   "mc": {
@@ -52007,7 +52037,7 @@
  },
  "nf-81754209": {
   "hltb": {
-   "at": "2026-11-18T14:07:42.051947+00:00",
+   "at": "2026-11-28T14:21:07.744648+00:00",
    "v": null
   },
   "mc": {
@@ -52083,7 +52113,7 @@
  },
  "nf-81763213": {
   "hltb": {
-   "at": "2026-11-18T14:07:41.595805+00:00",
+   "at": "2026-11-28T14:21:06.891715+00:00",
    "v": null
   },
   "mc": {
@@ -52491,7 +52521,7 @@
  },
  "nf-81984005": {
   "hltb": {
-   "at": "2026-11-18T14:07:40.702859+00:00",
+   "at": "2026-11-28T14:21:05.548957+00:00",
    "v": null
   },
   "mc": {
@@ -52505,7 +52535,7 @@
  },
  "nf-81993046": {
   "hltb": {
-   "at": "2026-11-18T14:07:38.656737+00:00",
+   "at": "2026-11-28T14:21:04.801011+00:00",
    "v": null
   },
   "mc": {
@@ -52618,7 +52648,7 @@
  },
  "nf-82048611": {
   "hltb": {
-   "at": "2026-11-18T14:07:38.656376+00:00",
+   "at": "2026-11-28T14:21:04.318218+00:00",
    "v": null
   },
   "mc": {
@@ -61542,7 +61572,7 @@
  },
  "ps-10005142": {
   "hltb": {
-   "at": "2026-11-26T15:29:28.474138+00:00",
+   "at": "2026-11-28T14:21:33.754049+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -61763,7 +61793,7 @@
  },
  "ps-10005197": {
   "hltb": {
-   "at": "2026-11-26T15:29:26.198201+00:00",
+   "at": "2026-11-28T14:21:14.007403+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -65565,7 +65595,7 @@
  },
  "ps-10008668": {
   "hltb": {
-   "at": "2026-11-26T15:29:48.086556+00:00",
+   "at": "2026-11-28T14:21:33.971641+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -67305,8 +67335,7 @@
  },
  "ps-10010296": {
   "hltb": {
-   "at": "2026-11-26T15:29:48.373536+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:54.312984+00:00",
    "v": null
   },
   "mc": {
@@ -67552,8 +67581,7 @@
  },
  "ps-10010692": {
   "hltb": {
-   "at": "2026-11-26T15:29:48.246284+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:21:54.284248+00:00",
    "v": null
   },
   "mc": {
@@ -69210,7 +69238,7 @@
    }
   },
   "steam": {
-   "at": "2026-11-18T14:07:38.658767+00:00",
+   "at": "2026-11-28T14:21:00.188645+00:00",
    "v": null
   }
  },
@@ -69551,7 +69579,8 @@
  },
  "ps-10016581": {
   "hltb": {
-   "at": "2026-11-18T14:07:47.440952+00:00",
+   "at": "2026-11-28T14:21:13.606558+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -77794,7 +77823,7 @@
  },
  "ps-227969": {
   "hltb": {
-   "at": "2026-11-26T15:29:28.303420+00:00",
+   "at": "2026-11-28T14:21:33.674790+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -86252,6 +86281,52 @@
    }
   }
  },
+ "steam-1005930": {
+  "hltb": {
+   "at": "2026-11-28T14:25:27.508193+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:27.431790+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:33.935589+00:00",
+   "forced": 1005930,
+   "v": {
+    "appid": 1005930,
+    "name": "Timeflow – Life Sim",
+    "neg": 104,
+    "owners": "50,000 .. 100,000",
+    "pos": 1439,
+    "price": 14.99,
+    "publisher": "Digital Geckos",
+    "tags": [
+     "Life Sim",
+     "Economy",
+     "Time Management",
+     "Education",
+     "Sandbox",
+     "Capitalism",
+     "PvP",
+     "Tabletop",
+     "Turn-Based Strategy",
+     "Character Customization",
+     "RPG",
+     "Strategy",
+     "2D",
+     "Isometric",
+     "Text-Based",
+     "Choices Matter",
+     "Indie",
+     "Simulation",
+     "Early Access",
+     "Multiplayer"
+    ]
+   }
+  }
+ },
  "steam-1006220": {
   "hltb": {
    "at": "2026-10-23T16:31:11.012816+00:00",
@@ -87954,11 +88029,11 @@
  },
  "steam-1018930": {
   "hltb": {
-   "at": "2026-11-18T14:08:50.384027+00:00",
+   "at": "2026-11-28T14:22:13.779587+00:00",
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:45.659652+00:00",
+   "at": "2026-11-28T14:21:01.072822+00:00",
    "v": null
   },
   "steam": {
@@ -88400,6 +88475,42 @@
      "Multiple Endings",
      "Cute",
      "2D"
+    ]
+   }
+  }
+ },
+ "steam-1025140": {
+  "hltb": {
+   "at": "2026-11-28T14:25:47.974824+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:27.824909+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:35.006401+00:00",
+   "forced": 1025140,
+   "v": {
+    "appid": 1025140,
+    "name": "LAMUNATION! -international-",
+    "neg": 57,
+    "owners": "20,000 .. 50,000",
+    "pos": 675,
+    "price": 12.99,
+    "publisher": "Love Lab, Inc.",
+    "tags": [
+     "Sexual Content",
+     "Visual Novel",
+     "Casual",
+     "Anime",
+     "Adventure",
+     "Simulation",
+     "Nudity",
+     "Memes",
+     "Comedy",
+     "NSFW"
     ]
    }
   }
@@ -93686,7 +93797,7 @@
  },
  "steam-1054800": {
   "hltb": {
-   "at": "2026-11-18T14:12:09.384423+00:00",
+   "at": "2026-11-28T14:27:30.190494+00:00",
    "v": null
   },
   "mc": {
@@ -95873,7 +95984,7 @@
  },
  "steam-1063770": {
   "hltb": {
-   "at": "2026-11-27T00:04:50.088794+00:00",
+   "at": "2026-11-28T14:22:38.986901+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -97114,9 +97225,15 @@
  },
  "steam-1067850": {
   "hltb": {
-   "at": "2026-11-26T15:33:01.514154+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:23:14.051482+00:00",
+   "v": {
+    "comp": 9.6,
+    "extra": 6.8,
+    "id": 69476,
+    "main": 6.0,
+    "title": "Kindergarten 2",
+    "year": 2019
+   }
   },
   "mc": {
    "at": "2026-11-26T15:28:23.732079+00:00",
@@ -100002,6 +100119,63 @@
      "Moddable",
      "Short",
      "FPS"
+    ]
+   }
+  }
+ },
+ "steam-1079450": {
+  "hltb": {
+   "at": "2026-11-28T14:24:01.074149+00:00",
+   "v": {
+    "comp": null,
+    "extra": 3.3,
+    "id": 73310,
+    "main": 1.7,
+    "title": "Escape Lala II",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:11.437929+00:00",
+   "v": {
+    "genres": [
+     "Point-and-Click"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "escape-lala-2-retro-point-and-click-adventure",
+    "title": "Escape Lala 2 - Retro Point and Click Adventure",
+    "user": 7.7,
+    "userCount": 6,
+    "year": 2019
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:16.113899+00:00",
+   "forced": 1079450,
+   "v": {
+    "appid": 1079450,
+    "name": "Escape Lala 2 - Retro Point and Click Adventure",
+    "neg": 2,
+    "owners": "0 .. 20,000",
+    "pos": 149,
+    "price": 4.99,
+    "publisher": "DuckbearLab",
+    "tags": [
+     "Adventure",
+     "Indie",
+     "Point & Click",
+     "Retro",
+     "Puzzle",
+     "Singleplayer",
+     "Pixel Graphics",
+     "Family Friendly",
+     "2D",
+     "Old School",
+     "Atmospheric",
+     "Story Rich",
+     "Cute",
+     "Mystery"
     ]
    }
   }
@@ -109170,7 +109344,7 @@
  },
  "steam-1126310": {
   "hltb": {
-   "at": "2026-11-18T14:09:59.970621+00:00",
+   "at": "2026-11-28T14:24:20.694609+00:00",
    "v": null
   },
   "mc": {
@@ -110988,6 +111162,41 @@
      "Multiplayer",
      "Time Attack"
     ]
+   }
+  }
+ },
+ "steam-1133700": {
+  "hltb": {
+   "at": "2026-11-28T14:23:11.121031+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:01.953300+00:00",
+   "v": {
+    "genres": [
+     "Action"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "curve-fever-pro",
+    "title": "Curve Fever Pro",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:02.793320+00:00",
+   "forced": 1133700,
+   "v": {
+    "appid": 1133700,
+    "name": "Curve Fever",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Hidden Monster Games",
+    "tags": []
    }
   }
  },
@@ -114463,6 +114672,59 @@
    }
   }
  },
+ "steam-1147750": {
+  "hltb": {
+   "at": "2026-11-28T14:22:10.193122+00:00",
+   "v": {
+    "comp": null,
+    "extra": 0.6,
+    "id": 73054,
+    "main": 0.5,
+    "title": "Fishy",
+    "year": 2021
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:00.587306+00:00",
+   "v": {
+    "genres": [
+     "Visual Novel"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "fishy",
+    "title": "fishy",
+    "user": null,
+    "userCount": 0,
+    "year": 2021
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:01.126551+00:00",
+   "forced": 1147750,
+   "v": {
+    "appid": 1147750,
+    "name": "Fishy",
+    "neg": 88,
+    "owners": "50,000 .. 100,000",
+    "pos": 1322,
+    "price": null,
+    "publisher": "keron veal",
+    "tags": [
+     "Free to Play",
+     "Indie",
+     "Casual",
+     "Action",
+     "Adventure",
+     "Psychological Horror",
+     "3D Platformer",
+     "Sexual Content",
+     "Multiplayer",
+     "Memes"
+    ]
+   }
+  }
+ },
  "steam-1147890": {
   "hltb": {
    "at": "2026-10-26T13:06:07.437931+00:00",
@@ -116702,6 +116964,47 @@
    }
   }
  },
+ "steam-1161190": {
+  "hltb": {
+   "at": "2026-11-28T14:26:22.770287+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:30.356080+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:39.460060+00:00",
+   "forced": 1161190,
+   "v": {
+    "appid": 1161190,
+    "name": "Natsu no Iro no Nostalgia",
+    "neg": 47,
+    "owners": "20,000 .. 50,000",
+    "pos": 471,
+    "price": 29.99,
+    "publisher": "HIKARI FIELD",
+    "tags": [
+     "Sexual Content",
+     "Nudity",
+     "Visual Novel",
+     "Casual",
+     "Adventure",
+     "Gore",
+     "Anime",
+     "Violent",
+     "Horror",
+     "Drama",
+     "Dating Sim",
+     "Story Rich",
+     "Atmospheric",
+     "Cute",
+     "Interactive Fiction",
+     "Cartoony"
+    ]
+   }
+  }
+ },
  "steam-1161490": {
   "hltb": {
    "at": "2026-11-10T13:37:58.594985+00:00",
@@ -117220,6 +117523,58 @@
    }
   }
  },
+ "steam-1163910": {
+  "hltb": {
+   "at": "2026-11-28T14:26:06.989482+00:00",
+   "v": {
+    "comp": null,
+    "extra": 4.5,
+    "id": 74084,
+    "main": null,
+    "title": "Brass Brigade",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:27.989941+00:00",
+   "v": {
+    "genres": [
+     "Third Person Shooter"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "brass-brigade",
+    "title": "Brass Brigade",
+    "user": null,
+    "userCount": 1,
+    "year": 2019
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:36.134003+00:00",
+   "forced": 1163910,
+   "v": {
+    "appid": 1163910,
+    "name": "Brass Brigade",
+    "neg": 42,
+    "owners": "20,000 .. 50,000",
+    "pos": 493,
+    "price": 14.99,
+    "publisher": "Henry Kucab",
+    "tags": [
+     "Action",
+     "Indie",
+     "World War II",
+     "Third-Person Shooter",
+     "FPS",
+     "Violent",
+     "War",
+     "Sandbox",
+     "Singleplayer"
+    ]
+   }
+  }
+ },
  "steam-1164000": {
   "hltb": {
    "at": "2026-11-27T15:21:52.546742+00:00",
@@ -117551,6 +117906,61 @@
    }
   }
  },
+ "steam-1165170": {
+  "hltb": {
+   "at": "2026-11-28T14:23:12.270734+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 74228,
+    "main": 0.3,
+    "title": "Morok",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:02.679814+00:00",
+   "v": {
+    "genres": [
+     "Visual Novel"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "morok",
+    "title": "Morok",
+    "user": null,
+    "userCount": 0,
+    "year": 2019
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:05.024314+00:00",
+   "forced": 1165170,
+   "v": {
+    "appid": 1165170,
+    "name": "Morok",
+    "neg": 23,
+    "owners": "0 .. 20,000",
+    "pos": 84,
+    "price": null,
+    "publisher": "Varoi games",
+    "tags": [
+     "Free to Play",
+     "Indie",
+     "Casual",
+     "Adventure",
+     "Visual Novel",
+     "Hand-drawn",
+     "Atmospheric",
+     "Dark",
+     "Surreal",
+     "Story Rich",
+     "Great Soundtrack",
+     "Beautiful"
+    ]
+   }
+  }
+ },
  "steam-1165860": {
   "hltb": {
    "at": "2026-10-26T12:04:19.908813+00:00",
@@ -117786,7 +118196,7 @@
  },
  "steam-1167570": {
   "hltb": {
-   "at": "2026-11-27T00:04:29.927099+00:00",
+   "at": "2026-11-28T14:22:18.963095+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -128046,11 +128456,11 @@
  },
  "steam-1216080": {
   "hltb": {
-   "at": "2026-11-18T14:07:48.337514+00:00",
+   "at": "2026-11-28T14:22:06.287186+00:00",
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:41.894198+00:00",
+   "at": "2026-11-28T14:21:00.189194+00:00",
    "v": null
   },
   "steam": {
@@ -130501,9 +130911,15 @@
  },
  "steam-1229580": {
   "hltb": {
-   "at": "2026-11-27T00:06:53.304918+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:25.146879+00:00",
+   "v": {
+    "comp": 8.9,
+    "extra": 4.5,
+    "id": 84473,
+    "main": 3.0,
+    "title": "Disc Room",
+    "year": 2020
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:37.056657+00:00",
@@ -134134,6 +134550,69 @@
    }
   }
  },
+ "steam-1248840": {
+  "hltb": {
+   "at": "2026-11-28T14:24:19.578557+00:00",
+   "v": {
+    "comp": 10.9,
+    "extra": 8.6,
+    "id": 107397,
+    "main": 7.0,
+    "title": "Sephonie",
+    "year": 2022
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:16.882170+00:00",
+   "v": {
+    "genres": [
+     "3D Platformer"
+    ],
+    "reviews": 5,
+    "score": 72,
+    "slug": "sephonie",
+    "title": "Sephonie",
+    "user": null,
+    "userCount": 2,
+    "year": 2022
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:20.575924+00:00",
+   "forced": 1248840,
+   "v": {
+    "appid": 1248840,
+    "name": "Sephonie",
+    "neg": 23,
+    "owners": "0 .. 20,000",
+    "pos": 243,
+    "price": 19.99,
+    "publisher": "Analgesic Productions",
+    "tags": [
+     "3D Platformer",
+     "Atmospheric",
+     "Nature",
+     "Parkour",
+     "Relaxing",
+     "Female Protagonist",
+     "Adventure",
+     "LGBTQ+",
+     "Platformer",
+     "Surreal",
+     "Colorful",
+     "Story Rich",
+     "Singleplayer",
+     "Indie",
+     "Exploration",
+     "Third Person",
+     "3D",
+     "Fantasy",
+     "Political",
+     "Emotional"
+    ]
+   }
+  }
+ },
  "steam-1249010": {
   "hltb": {
    "at": "2026-10-23T16:35:32.962426+00:00",
@@ -135862,8 +136341,7 @@
  },
  "steam-1258780": {
   "hltb": {
-   "at": "2026-11-26T15:32:40.493510+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:58.950018+00:00",
    "v": null
   },
   "mc": {
@@ -140932,7 +141410,7 @@
  },
  "steam-1283630": {
   "hltb": {
-   "at": "2026-11-26T15:31:57.464025+00:00",
+   "at": "2026-11-28T14:22:17.715770+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -141516,9 +141994,15 @@
  },
  "steam-1285360": {
   "hltb": {
-   "at": "2026-11-27T00:05:30.821982+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:23:16.708958+00:00",
+   "v": {
+    "comp": 8.1,
+    "extra": 7.1,
+    "id": 355,
+    "main": 4.2,
+    "title": "Alien Hominid HD",
+    "year": 2007
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:28.697942+00:00",
@@ -146164,9 +146648,15 @@
  },
  "steam-1309950": {
   "hltb": {
-   "at": "2026-11-27T00:06:33.906623+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:24.543506+00:00",
+   "v": {
+    "comp": 4.7,
+    "extra": 4.3,
+    "id": 145115,
+    "main": 3.6,
+    "title": "Children of the Sun",
+    "year": 2024
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:36.695276+00:00",
@@ -146901,6 +147391,63 @@
      "Procedural Generation",
      "Indie",
      "Family Friendly"
+    ]
+   }
+  }
+ },
+ "steam-1318740": {
+  "hltb": {
+   "at": "2026-11-28T14:26:29.660520+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:33.306911+00:00",
+   "v": {
+    "genres": [
+     "Management"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "farlanders",
+    "title": "Farlanders",
+    "user": null,
+    "userCount": 3,
+    "year": 2023
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:45.016404+00:00",
+   "forced": 1318740,
+   "v": {
+    "appid": 1318740,
+    "name": "Farlanders",
+    "neg": 36,
+    "owners": "50,000 .. 100,000",
+    "pos": 488,
+    "price": 14.99,
+    "publisher": "Crytivo",
+    "tags": [
+     "City Builder",
+     "Turn-Based Strategy",
+     "Colony Sim",
+     "Space",
+     "Base-Building",
+     "Resource Management",
+     "Turn-Based",
+     "Mars",
+     "Building",
+     "Strategy",
+     "Management",
+     "2D",
+     "Procedural Generation",
+     "Simulation",
+     "Pixel Graphics",
+     "Sci-fi",
+     "Singleplayer",
+     "Survival",
+     "Replay Value",
+     "Difficult"
     ]
    }
   }
@@ -150123,7 +150670,7 @@
  },
  "steam-1337820": {
   "hltb": {
-   "at": "2026-11-27T00:04:49.895867+00:00",
+   "at": "2026-11-28T14:22:38.440486+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -161212,11 +161759,11 @@
  },
  "steam-1401220": {
   "hltb": {
-   "at": "2026-11-18T14:11:00.717764+00:00",
+   "at": "2026-11-28T14:26:19.352568+00:00",
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:08:08.414740+00:00",
+   "at": "2026-11-28T14:21:28.228664+00:00",
    "v": null
   },
   "steam": {
@@ -164870,8 +165417,7 @@
  },
  "steam-1424520": {
   "hltb": {
-   "at": "2026-11-26T15:31:37.018247+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:16.013923+00:00",
    "v": null
   },
   "mc": {
@@ -167065,7 +167611,7 @@
  },
  "steam-1436680": {
   "hltb": {
-   "at": "2026-11-26T15:36:11.430064+00:00",
+   "at": "2026-11-28T14:24:44.739696+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -172789,7 +173335,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:19.159411+00:00",
+   "at": "2026-11-28T14:21:35.122553+00:00",
    "v": null
   },
   "steam": {
@@ -174141,9 +174687,15 @@
  },
  "steam-1478340": {
   "hltb": {
-   "at": "2026-11-27T00:07:55.509661+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:27:24.224449+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 132058,
+    "main": null,
+    "title": "Turbo Sliders Unlimited",
+    "year": 2022
+   }
   },
   "mc": {
    "at": "2026-11-24T16:03:43.626540+00:00",
@@ -174202,7 +174754,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:50.668539+00:00",
+   "at": "2026-11-28T14:21:12.204762+00:00",
    "v": null
   },
   "steam": {
@@ -178236,6 +178788,63 @@
    }
   }
  },
+ "steam-1504250": {
+  "hltb": {
+   "at": "2026-11-28T14:26:30.120365+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:33.875064+00:00",
+   "v": {
+    "genres": [
+     "Defense"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "paper-planet",
+    "title": "Paper Planet",
+    "user": null,
+    "userCount": 1,
+    "year": 2023
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:46.145867+00:00",
+   "forced": 1504250,
+   "v": {
+    "appid": 1504250,
+    "name": "Paper Planet",
+    "neg": 61,
+    "owners": "50,000 .. 100,000",
+    "pos": 416,
+    "price": 14.99,
+    "publisher": "2 Left Thumbs",
+    "tags": [
+     "Action Roguelike",
+     "Tower Defense",
+     "Bullet Hell",
+     "Arcade",
+     "Local Co-Op",
+     "Rogue-like",
+     "Shoot 'Em Up",
+     "Hand-drawn",
+     "Cartoony",
+     "Space",
+     "Local Multiplayer",
+     "Multiplayer",
+     "Co-op",
+     "Family Friendly",
+     "Top-Down Shooter",
+     "Cartoon",
+     "Funny",
+     "Action",
+     "Retro",
+     "Cute"
+    ]
+   }
+  }
+ },
  "steam-1504340": {
   "hltb": {
    "at": "2026-10-26T12:02:05.863704+00:00",
@@ -181319,8 +181928,7 @@
  },
  "steam-1520470": {
   "hltb": {
-   "at": "2026-11-26T15:43:31.886841+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:28:17.837164+00:00",
    "v": null
   },
   "mc": {
@@ -188014,6 +188622,41 @@
      "Singleplayer",
      "Relaxing",
      "Nudity"
+    ]
+   }
+  }
+ },
+ "steam-1560060": {
+  "hltb": {
+   "at": "2026-11-28T14:23:14.837810+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:04.697080+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:08.344710+00:00",
+   "forced": 1560060,
+   "v": {
+    "appid": 1560060,
+    "name": "封神外传",
+    "neg": 16,
+    "owners": "20,000 .. 50,000",
+    "pos": 449,
+    "price": 4.99,
+    "publisher": "BETA",
+    "tags": [
+     "RPG",
+     "1990's",
+     "Drama",
+     "Romance",
+     "Story Rich",
+     "Turn-Based Combat",
+     "Indie",
+     "Singleplayer",
+     "Adventure",
+     "RPGMaker"
     ]
    }
   }
@@ -198219,6 +198862,111 @@
      "Adventure",
      "Action-Adventure",
      "Short"
+    ]
+   }
+  }
+ },
+ "steam-1622130": {
+  "hltb": {
+   "at": "2026-11-28T14:22:07.352258+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 151750,
+    "main": null,
+    "title": "Our Life: Now & Forever",
+    "year": null
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:00.189411+00:00",
+   "v": {
+    "genres": [
+     "Visual Novel"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "our-life-now-and-forever",
+    "title": "Our Life: Now & Forever",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:00.863019+00:00",
+   "forced": 1622130,
+   "v": {
+    "appid": 1622130,
+    "name": "Our Life: Now & Forever",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "",
+    "tags": []
+   }
+  }
+ },
+ "steam-1622350": {
+  "hltb": {
+   "at": "2026-11-28T14:26:28.401410+00:00",
+   "v": {
+    "comp": 3.7,
+    "extra": 3.3,
+    "id": 151714,
+    "main": 3.0,
+    "title": "Copycat",
+    "year": 2024
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:32.301519+00:00",
+   "v": {
+    "genres": [
+     "Third-Person Adventure"
+    ],
+    "reviews": 13,
+    "score": 66,
+    "slug": "copycat",
+    "title": "Copycat",
+    "user": 6,
+    "userCount": 34,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:42.798928+00:00",
+   "forced": 1622350,
+   "v": {
+    "appid": 1622350,
+    "name": "Copycat",
+    "neg": 364,
+    "owners": "100,000 .. 200,000",
+    "pos": 2231,
+    "price": 14.99,
+    "publisher": "Neverland Entertainment, CriticalLeap, Spoonful Of Wonder",
+    "tags": [
+     "Cats",
+     "Emotional",
+     "Indie",
+     "Adventure",
+     "Story Rich",
+     "Atmospheric",
+     "Singleplayer",
+     "Controller",
+     "Walking Simulator",
+     "Narration",
+     "Exploration",
+     "Third Person",
+     "3D",
+     "Colorful",
+     "Drama",
+     "Character Customization",
+     "Psychological Horror",
+     "Female Protagonist",
+     "Horror",
+     "Cute"
     ]
    }
   }
@@ -208747,9 +209495,15 @@
  },
  "steam-1705140": {
   "hltb": {
-   "at": "2026-11-27T00:05:30.861467+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:23:16.808266+00:00",
+   "v": {
+    "comp": 59.9,
+    "extra": 47.7,
+    "id": 128628,
+    "main": 26.4,
+    "title": "Final Profit: A Shop RPG",
+    "year": 2023
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:28.881723+00:00",
@@ -210836,7 +211590,7 @@
  },
  "steam-1719180": {
   "hltb": {
-   "at": "2026-11-18T14:08:53.960838+00:00",
+   "at": "2026-11-28T14:24:01.900831+00:00",
    "v": null
   },
   "mc": {
@@ -211136,7 +211890,7 @@
  },
  "steam-1721470": {
   "hltb": {
-   "at": "2026-11-26T15:43:12.343404+00:00",
+   "at": "2026-11-28T14:27:54.707959+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -212119,7 +212873,7 @@
  },
  "steam-1727660": {
   "hltb": {
-   "at": "2026-11-18T14:08:47.758148+00:00",
+   "at": "2026-11-28T14:22:09.663121+00:00",
    "v": null
   },
   "mc": {
@@ -212295,6 +213049,66 @@
      "Retro",
      "Multiplayer",
      "Singleplayer"
+    ]
+   }
+  }
+ },
+ "steam-1729300": {
+  "hltb": {
+   "at": "2026-11-28T14:27:22.686840+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 153347,
+    "main": null,
+    "title": "PlayForm: Human Dynamics",
+    "year": 2022
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:35.108632+00:00",
+   "v": {
+    "genres": [
+     "3D Platformer"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "playform",
+    "title": "PlayForm",
+    "user": null,
+    "userCount": 0,
+    "year": 2022
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:47.240506+00:00",
+   "forced": 1729300,
+   "v": {
+    "appid": 1729300,
+    "name": "PlayForm: Human Dynamics",
+    "neg": 16,
+    "owners": "0 .. 20,000",
+    "pos": 144,
+    "price": 19.99,
+    "publisher": "Code}{atch",
+    "tags": [
+     "Sandbox",
+     "Simulation",
+     "Physics",
+     "Parkour",
+     "Funny",
+     "Building",
+     "3D Platformer",
+     "Comedy",
+     "Open World",
+     "3D",
+     "Action",
+     "Colorful",
+     "Indie",
+     "Singleplayer",
+     "Cute",
+     "First-Person",
+     "Adventure"
     ]
    }
   }
@@ -214588,8 +215402,7 @@
  },
  "steam-1745680": {
   "hltb": {
-   "at": "2026-11-26T15:42:10.597450+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:33.520173+00:00",
    "v": null
   },
   "mc": {
@@ -214750,8 +215563,7 @@
  },
  "steam-1745790": {
   "hltb": {
-   "at": "2026-11-26T15:36:53.395525+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:17.993364+00:00",
    "v": null
   },
   "mc": {
@@ -217104,8 +217916,7 @@
  },
  "steam-1765150": {
   "hltb": {
-   "at": "2026-11-26T15:40:24.287759+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:10.005035+00:00",
    "v": null
   },
   "mc": {
@@ -221855,6 +222666,50 @@
    }
   }
  },
+ "steam-1801660": {
+  "hltb": {
+   "at": "2026-11-28T14:23:17.210228+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:05.606593+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:11.715700+00:00",
+   "forced": 1801660,
+   "v": {
+    "appid": 1801660,
+    "name": "未来战士",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 111,
+    "price": 4.99,
+    "publisher": "BIFROST CLOUD PTE. LTD.",
+    "tags": [
+     "Adventure",
+     "Action",
+     "Shooter",
+     "Arcade",
+     "2D Platformer",
+     "Twin Stick Shooter",
+     "Bullet Hell",
+     "2D",
+     "Anime",
+     "Cute",
+     "Colorful",
+     "1990's",
+     "Fantasy",
+     "Relaxing",
+     "Futuristic",
+     "Atmospheric",
+     "Combat",
+     "Singleplayer",
+     "Casual"
+    ]
+   }
+  }
+ },
  "steam-1801850": {
   "hltb": {
    "at": "2026-11-24T16:11:19.304313+00:00",
@@ -224652,7 +225507,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:17.245898+00:00",
+   "at": "2026-11-28T14:21:34.747455+00:00",
    "v": null
   },
   "steam": {
@@ -227837,8 +228692,7 @@
  },
  "steam-1843090": {
   "hltb": {
-   "at": "2026-11-26T15:41:07.163115+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:26.446569+00:00",
    "v": null
   },
   "mc": {
@@ -232065,8 +232919,7 @@
  },
  "steam-1879340": {
   "hltb": {
-   "at": "2026-11-26T15:31:37.359788+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:17.212666+00:00",
    "v": null
   },
   "mc": {
@@ -234194,7 +235047,7 @@
  },
  "steam-1894680": {
   "hltb": {
-   "at": "2026-11-27T00:04:29.935047+00:00",
+   "at": "2026-11-28T14:22:37.769655+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -238265,8 +239118,7 @@
  },
  "steam-1922060": {
   "hltb": {
-   "at": "2026-11-26T15:42:30.408740+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:33.705818+00:00",
    "v": null
   },
   "mc": {
@@ -239778,6 +240630,69 @@
    }
   }
  },
+ "steam-1931770": {
+  "hltb": {
+   "at": "2026-11-28T14:23:13.384926+00:00",
+   "v": {
+    "comp": 10.1,
+    "extra": 9.8,
+    "id": 106929,
+    "main": 9.1,
+    "title": "Chants of Sennaar",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:03.912060+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": 15,
+    "score": 86,
+    "slug": "chants-of-sennaar",
+    "title": "Chants of Sennaar",
+    "user": 8.5,
+    "userCount": 271,
+    "year": 2023
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:06.148638+00:00",
+   "forced": 1931770,
+   "v": {
+    "appid": 1931770,
+    "name": "Chants of Sennaar",
+    "neg": 547,
+    "owners": "200,000 .. 500,000",
+    "pos": 31307,
+    "price": 19.99,
+    "publisher": "Focus Entertainment",
+    "tags": [
+     "Puzzle",
+     "Adventure",
+     "Singleplayer",
+     "Indie",
+     "Colorful",
+     "Point & Click",
+     "Word Game",
+     "Atmospheric",
+     "Detective",
+     "Stylized",
+     "Mythology",
+     "Exploration",
+     "Great Soundtrack",
+     "Story Rich",
+     "Stealth",
+     "Language Learning",
+     "Mystery",
+     "Puzzle-Platformer",
+     "Relaxing",
+     "Action-Adventure"
+    ]
+   }
+  }
+ },
  "steam-1932230": {
   "hltb": {
    "at": "2026-10-23T16:12:46.775639+00:00",
@@ -240029,8 +240944,7 @@
  },
  "steam-1934370": {
   "hltb": {
-   "at": "2026-11-26T15:31:35.607512+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:14.906564+00:00",
    "v": null
   },
   "mc": {
@@ -243555,7 +244469,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:09.811243+00:00",
+   "at": "2026-11-28T14:21:28.456667+00:00",
    "v": null
   },
   "steam": {
@@ -244101,8 +245015,7 @@
  },
  "steam-1965800": {
   "hltb": {
-   "at": "2026-11-26T15:34:48.709948+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:17.085673+00:00",
    "v": null
   },
   "mc": {
@@ -245183,6 +246096,63 @@
    }
   }
  },
+ "steam-1970580": {
+  "hltb": {
+   "at": "2026-11-28T14:27:34.655622+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:36.222298+00:00",
+   "v": {
+    "genres": [
+     "Roguelike"
+    ],
+    "reviews": 6,
+    "score": 76,
+    "slug": "backpack-hero",
+    "title": "Backpack Hero",
+    "user": 6.9,
+    "userCount": 26,
+    "year": 2023
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:50.576731+00:00",
+   "forced": 1970580,
+   "v": {
+    "appid": 1970580,
+    "name": "Backpack Hero",
+    "neg": 948,
+    "owners": "500,000 .. 1,000,000",
+    "pos": 6744,
+    "price": 19.99,
+    "publisher": "Pretty Soon, IndieArk",
+    "tags": [
+     "Replay Value",
+     "Turn-Based",
+     "Inventory Management",
+     "Roguelike Deckbuilder",
+     "Deckbuilding",
+     "2D",
+     "Fantasy",
+     "Rogue-like",
+     "Strategy",
+     "Building",
+     "Choices Matter",
+     "Turn-Based Strategy",
+     "Casual",
+     "Rogue-lite",
+     "Procedural Generation",
+     "Singleplayer",
+     "Card Battler",
+     "Controller",
+     "Female Protagonist",
+     "Moddable"
+    ]
+   }
+  }
+ },
  "steam-1970980": {
   "hltb": {
    "at": "2026-10-26T13:39:08.609663+00:00",
@@ -246014,9 +246984,15 @@
  },
  "steam-1978590": {
   "hltb": {
-   "at": "2026-11-27T00:06:33.609058+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:23.961094+00:00",
+   "v": {
+    "comp": 16.7,
+    "extra": 9.4,
+    "id": 91722,
+    "main": 5.6,
+    "title": "Anger Foot",
+    "year": 2020
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:36.173076+00:00",
@@ -247572,7 +248548,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:42.806402+00:00",
+   "at": "2026-11-28T14:21:00.189661+00:00",
    "v": null
   },
   "steam": {
@@ -250205,6 +251181,63 @@
      "Steampunk",
      "Atmospheric",
      "Cartoon"
+    ]
+   }
+  }
+ },
+ "steam-2008510": {
+  "hltb": {
+   "at": "2026-11-28T14:27:54.275160+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:37.550150+00:00",
+   "v": {
+    "genres": [
+     "Top-Down Shoot-'Em-Up"
+    ],
+    "reviews": 10,
+    "score": 70,
+    "slug": "go-mecha-ball",
+    "title": "Go Mecha Ball",
+    "user": 6.5,
+    "userCount": 26,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:51.683214+00:00",
+   "forced": 2008510,
+   "v": {
+    "appid": 2008510,
+    "name": "Go Mecha Ball",
+    "neg": 51,
+    "owners": "50,000 .. 100,000",
+    "pos": 358,
+    "price": 19.99,
+    "publisher": "Super Rare Originals",
+    "tags": [
+     "Shoot 'Em Up",
+     "Twin Stick Shooter",
+     "Arcade",
+     "Rogue-like",
+     "Bullet Hell",
+     "Action",
+     "Arena Shooter",
+     "Rogue-lite",
+     "Action Roguelike",
+     "Shooter",
+     "Singleplayer",
+     "Pinball",
+     "Colorful",
+     "Top-Down",
+     "Cyberpunk",
+     "Futuristic",
+     "Robots",
+     "Pixel Graphics",
+     "Aliens",
+     "Mechs"
     ]
    }
   }
@@ -256274,9 +257307,15 @@
  },
  "steam-2060130": {
   "hltb": {
-   "at": "2026-11-27T00:06:53.908126+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:26.736500+00:00",
+   "v": {
+    "comp": 16.9,
+    "extra": 11.8,
+    "id": 109863,
+    "main": 9.9,
+    "title": "Return to Monkey Island",
+    "year": 2022
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:37.567343+00:00",
@@ -259866,7 +260905,7 @@
  },
  "steam-2077870": {
   "hltb": {
-   "at": "2026-11-18T14:08:47.713360+00:00",
+   "at": "2026-11-28T14:22:08.891937+00:00",
    "v": null
   },
   "mc": {
@@ -260558,6 +261597,69 @@
     "price": null,
     "publisher": "",
     "tags": []
+   }
+  }
+ },
+ "steam-2084300": {
+  "hltb": {
+   "at": "2026-11-28T14:24:15.785366+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 142021,
+    "main": 55.0,
+    "title": "Schism",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:13.406116+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "schism",
+    "title": "Schism",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:18.394266+00:00",
+   "forced": 2084300,
+   "v": {
+    "appid": 2084300,
+    "name": "Schism",
+    "neg": 3,
+    "owners": "0 .. 20,000",
+    "pos": 109,
+    "price": 11.99,
+    "publisher": "2 Left Thumbs",
+    "tags": [
+     "Action Roguelike",
+     "RPG",
+     "Gun Customization",
+     "Bullet Hell",
+     "Replay Value",
+     "Looter Shooter",
+     "Dungeon Crawler",
+     "Rogue-like",
+     "Difficult",
+     "Top-Down Shooter",
+     "Shoot 'Em Up",
+     "Action",
+     "Action-Adventure",
+     "Post-apocalyptic",
+     "Abstract",
+     "Pixel Graphics",
+     "Procedural Generation",
+     "Sci-fi",
+     "Perma Death",
+     "Singleplayer"
+    ]
    }
   }
  },
@@ -262668,6 +263770,69 @@
      "Colorful",
      "Singleplayer",
      "RPG"
+    ]
+   }
+  }
+ },
+ "steam-2094750": {
+  "hltb": {
+   "at": "2026-11-28T14:26:23.126782+00:00",
+   "v": {
+    "comp": 3.3,
+    "extra": 2.6,
+    "id": 119471,
+    "main": 2.5,
+    "title": "Timeloop: Sink Again Beach",
+    "year": 2022
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:30.770802+00:00",
+   "v": {
+    "genres": [
+     "Action Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "timeloop-sink-again-beach",
+    "title": "Timeloop: Sink Again Beach",
+    "user": null,
+    "userCount": 3,
+    "year": 2022
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:40.564802+00:00",
+   "forced": 2094750,
+   "v": {
+    "appid": 2094750,
+    "name": "Timeloop: Sink Again Beach",
+    "neg": 27,
+    "owners": "20,000 .. 50,000",
+    "pos": 304,
+    "price": 11.99,
+    "publisher": "Fang's Lab",
+    "tags": [
+     "Adventure",
+     "Pirates",
+     "Sci-fi",
+     "Open World",
+     "Action-Adventure",
+     "Narration",
+     "Time Manipulation",
+     "Story Rich",
+     "Immersive Sim",
+     "Exploration",
+     "Cinematic",
+     "Cartoon",
+     "Hand-drawn",
+     "Stylized",
+     "Mystery",
+     "Comedy",
+     "Visual Novel",
+     "Atmospheric",
+     "Puzzle",
+     "Parody "
     ]
    }
   }
@@ -267848,7 +269013,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:13.592383+00:00",
+   "at": "2026-11-28T14:21:31.997922+00:00",
    "v": null
   },
   "steam": {
@@ -278725,7 +279890,7 @@
  },
  "steam-2205290": {
   "hltb": {
-   "at": "2026-11-26T15:33:44.899210+00:00",
+   "at": "2026-11-28T14:23:19.247704+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -286176,8 +287341,7 @@
  },
  "steam-2256970": {
   "hltb": {
-   "at": "2026-11-26T15:30:32.891850+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:10.826241+00:00",
    "v": null
   },
   "mc": {
@@ -286391,7 +287555,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:12.006658+00:00",
+   "at": "2026-11-28T14:21:29.218233+00:00",
    "v": null
   },
   "steam": {
@@ -291905,7 +293069,7 @@
  },
  "steam-2302540": {
   "hltb": {
-   "at": "2026-11-18T14:07:47.544437+00:00",
+   "at": "2026-11-28T14:21:54.468030+00:00",
    "v": null
   },
   "mc": {
@@ -293577,7 +294741,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-26T12:49:58.479958+00:00",
+   "at": "2026-11-28T14:21:21.486322+00:00",
    "v": null
   },
   "steam": {
@@ -298775,6 +299939,69 @@
    }
   }
  },
+ "steam-234900": {
+  "hltb": {
+   "at": "2026-11-28T14:27:29.060395+00:00",
+   "v": {
+    "comp": 9.4,
+    "extra": 6.8,
+    "id": 492,
+    "main": 6.1,
+    "title": "Anodyne",
+    "year": 2013
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:35.967942+00:00",
+   "v": {
+    "genres": [
+     "Open-World Action"
+    ],
+    "reviews": 11,
+    "score": 75,
+    "slug": "anodyne",
+    "title": "Anodyne",
+    "user": 6.8,
+    "userCount": 86,
+    "year": 2013
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:49.456335+00:00",
+   "forced": 234900,
+   "v": {
+    "appid": 234900,
+    "name": "Anodyne",
+    "neg": 132,
+    "owners": "100,000 .. 200,000",
+    "pos": 863,
+    "price": 14.99,
+    "publisher": "Analgesic Productions",
+    "tags": [
+     "Action-Adventure",
+     "Nonlinear",
+     "Exploration",
+     "Surreal",
+     "Psychological",
+     "Pixel Graphics",
+     "Top-Down",
+     "Retro",
+     "2D",
+     "Dark",
+     "Adventure",
+     "Atmospheric",
+     "Combat",
+     "Singleplayer",
+     "Indie",
+     "Action",
+     "Controller",
+     "Great Soundtrack",
+     "Puzzle",
+     "Casual"
+    ]
+   }
+  }
+ },
  "steam-2349550": {
   "hltb": {
    "at": "2026-10-23T14:46:29.844727+00:00",
@@ -299287,8 +300514,7 @@
  },
  "steam-2353730": {
   "hltb": {
-   "at": "2026-11-26T15:30:33.947860+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:11.110383+00:00",
    "v": null
   },
   "mc": {
@@ -301562,7 +302788,7 @@
  },
  "steam-2374000": {
   "hltb": {
-   "at": "2026-11-18T14:12:04.065270+00:00",
+   "at": "2026-11-28T14:27:21.528935+00:00",
    "v": null
   },
   "mc": {
@@ -302982,8 +304208,7 @@
  },
  "steam-2384920": {
   "hltb": {
-   "at": "2026-11-26T15:37:58.259897+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:07.909751+00:00",
    "v": null
   },
   "mc": {
@@ -314191,8 +315416,7 @@
  },
  "steam-2475040": {
   "hltb": {
-   "at": "2026-11-26T15:38:19.198752+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:19.629754+00:00",
    "v": null
   },
   "mc": {
@@ -318307,8 +319531,7 @@
  },
  "steam-2511290": {
   "hltb": {
-   "at": "2026-11-26T15:34:48.280682+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:16.391631+00:00",
    "v": null
   },
   "mc": {
@@ -319220,8 +320443,7 @@
  },
  "steam-2516990": {
   "hltb": {
-   "at": "2026-11-26T15:38:19.255095+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:20.581813+00:00",
    "v": null
   },
   "mc": {
@@ -320462,8 +321684,7 @@
  },
  "steam-2525680": {
   "hltb": {
-   "at": "2026-11-27T00:07:36.034995+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:23.787103+00:00",
    "v": null
   },
   "mc": {
@@ -320700,8 +321921,7 @@
  },
  "steam-2529510": {
   "hltb": {
-   "at": "2026-11-26T15:34:47.966357+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:14.878029+00:00",
    "v": null
   },
   "mc": {
@@ -328932,7 +330152,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:07:48.161063+00:00",
+   "at": "2026-11-28T14:21:04.161190+00:00",
    "v": null
   },
   "steam": {
@@ -329452,11 +330672,11 @@
  },
  "steam-2620": {
   "hltb": {
-   "at": "2026-11-18T14:09:55.496379+00:00",
+   "at": "2026-11-28T14:24:20.654386+00:00",
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:54.245242+00:00",
+   "at": "2026-11-28T14:21:21.695635+00:00",
    "v": null
   },
   "steam": {
@@ -332672,8 +333892,7 @@
  },
  "steam-2654490": {
   "hltb": {
-   "at": "2026-11-27T00:04:50.190410+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:57.867885+00:00",
    "v": null
   },
   "mc": {
@@ -335200,7 +336419,7 @@
  },
  "steam-2677040": {
   "hltb": {
-   "at": "2026-11-26T15:34:06.308383+00:00",
+   "at": "2026-11-28T14:23:21.104337+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -337266,7 +338485,7 @@
  },
  "steam-2695080": {
   "hltb": {
-   "at": "2026-11-18T14:08:55.729910+00:00",
+   "at": "2026-11-28T14:24:13.374464+00:00",
    "v": null
   },
   "mc": {
@@ -337613,7 +338832,8 @@
  },
  "steam-2697490": {
   "hltb": {
-   "at": "2026-11-18T14:10:58.711791+00:00",
+   "at": "2026-11-28T14:25:46.918952+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -341333,7 +342553,7 @@
  },
  "steam-2729480": {
   "hltb": {
-   "at": "2026-11-18T14:10:58.075533+00:00",
+   "at": "2026-11-28T14:25:25.638482+00:00",
    "v": null
   },
   "mc": {
@@ -342183,7 +343403,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:08:18.318892+00:00",
+   "at": "2026-11-28T14:21:35.102727+00:00",
    "v": null
   },
   "steam": {
@@ -345006,8 +346226,7 @@
  },
  "steam-2761970": {
   "hltb": {
-   "at": "2026-11-26T15:32:40.973518+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:09.542766+00:00",
    "v": null
   },
   "mc": {
@@ -349170,8 +350389,7 @@
  },
  "steam-2795060": {
   "hltb": {
-   "at": "2026-11-26T15:42:10.104232+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:30.201512+00:00",
    "v": null
   },
   "mc": {
@@ -351351,8 +352569,7 @@
  },
  "steam-2819030": {
   "hltb": {
-   "at": "2026-11-26T15:41:27.447136+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:27.908902+00:00",
    "v": null
   },
   "mc": {
@@ -352475,7 +353692,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-18T14:07:55.774617+00:00",
+   "at": "2026-11-28T14:21:23.088031+00:00",
    "v": null
   },
   "steam": {
@@ -353900,7 +355117,7 @@
  },
  "steam-2834780": {
   "hltb": {
-   "at": "2026-11-18T14:10:02.893249+00:00",
+   "at": "2026-11-28T14:25:04.709121+00:00",
    "v": null
   },
   "mc": {
@@ -365079,8 +366296,7 @@
  },
  "steam-291710": {
   "hltb": {
-   "at": "2026-11-26T15:41:07.357381+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:26.453828+00:00",
    "v": null
   },
   "mc": {
@@ -366977,7 +368193,7 @@
  },
  "steam-2936180": {
   "hltb": {
-   "at": "2026-11-27T00:05:50.886489+00:00",
+   "at": "2026-11-28T14:23:41.115744+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -368065,8 +369281,7 @@
  },
  "steam-294570": {
   "hltb": {
-   "at": "2026-11-26T15:36:54.758472+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:18.520851+00:00",
    "v": null
   },
   "mc": {
@@ -368495,8 +369710,7 @@
  },
  "steam-2948680": {
   "hltb": {
-   "at": "2026-11-26T15:35:51.496869+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:24.533781+00:00",
    "v": null
   },
   "mc": {
@@ -369707,8 +370921,7 @@
  },
  "steam-2958580": {
   "hltb": {
-   "at": "2026-11-26T15:30:54.000732+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:12.355292+00:00",
    "v": null
   },
   "mc": {
@@ -373246,7 +374459,7 @@
  },
  "steam-2985750": {
   "hltb": {
-   "at": "2026-11-26T15:40:04.449805+00:00",
+   "at": "2026-11-28T14:26:50.742598+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -373547,6 +374760,48 @@
      "Co-op",
      "Rogue-like"
     ]
+   }
+  }
+ },
+ "steam-2986450": {
+  "hltb": {
+   "at": "2026-11-28T14:25:16.044071+00:00",
+   "v": {
+    "comp": 15.4,
+    "extra": 11.7,
+    "id": 157614,
+    "main": 8.8,
+    "title": "Metro Gravity",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:23.880399+00:00",
+   "v": {
+    "genres": [
+     "3D Platformer"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "metro-gravity",
+    "title": "Metro Gravity",
+    "user": 7.8,
+    "userCount": 5,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:27.246957+00:00",
+   "forced": 2986450,
+   "v": {
+    "appid": 2986450,
+    "name": "Metro Gravity",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 12.99,
+    "publisher": "mrkogamedev",
+    "tags": []
    }
   }
  },
@@ -374244,8 +375499,7 @@
  },
  "steam-2992180": {
   "hltb": {
-   "at": "2026-11-26T15:30:54.083006+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:12.391072+00:00",
    "v": null
   },
   "mc": {
@@ -375671,7 +376925,7 @@
  },
  "steam-3004140": {
   "hltb": {
-   "at": "2026-11-26T15:42:30.520380+00:00",
+   "at": "2026-11-28T14:27:34.120433+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -376049,6 +377303,48 @@
      "Drama",
      "Indie"
     ]
+   }
+  }
+ },
+ "steam-3010290": {
+  "hltb": {
+   "at": "2026-11-28T14:23:20.438899+00:00",
+   "v": {
+    "comp": null,
+    "extra": 9.7,
+    "id": 174313,
+    "main": 7.1,
+    "title": "Heroes of the Seven Islands",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:06.576910+00:00",
+   "v": {
+    "genres": [
+     "RPG"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "heroes-of-the-seven-islands",
+    "title": "Heroes of the Seven Islands",
+    "user": null,
+    "userCount": 1,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:13.895402+00:00",
+   "forced": 3010290,
+   "v": {
+    "appid": 3010290,
+    "name": "Heroes of the Seven Islands",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 11.99,
+    "publisher": "2 Left Thumbs",
+    "tags": []
    }
   }
  },
@@ -376585,8 +377881,7 @@
  },
  "steam-3015350": {
   "hltb": {
-   "at": "2026-11-27T00:07:35.660163+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:28.877649+00:00",
    "v": null
   },
   "mc": {
@@ -379166,8 +380461,7 @@
  },
  "steam-3034130": {
   "hltb": {
-   "at": "2026-11-26T15:35:51.254739+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:24.419529+00:00",
    "v": null
   },
   "mc": {
@@ -380720,8 +382014,7 @@
  },
  "steam-3042680": {
   "hltb": {
-   "at": "2026-11-26T15:37:57.574856+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:07.620213+00:00",
    "v": null
   },
   "mc": {
@@ -387039,8 +388332,7 @@
  },
  "steam-3107680": {
   "hltb": {
-   "at": "2026-11-27T00:04:29.269190+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:14.969301+00:00",
    "v": null
   },
   "mc": {
@@ -388710,6 +390002,48 @@
    }
   }
  },
+ "steam-3123540": {
+  "hltb": {
+   "at": "2026-11-28T14:27:25.317669+00:00",
+   "v": {
+    "comp": 20.7,
+    "extra": null,
+    "id": 183783,
+    "main": null,
+    "title": "Lover's Enigma",
+    "year": null
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:35.459212+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": 3,
+    "score": null,
+    "slug": "lovers-enigma",
+    "title": "Lover's Enigma",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:48.368108+00:00",
+   "forced": 3123540,
+   "v": {
+    "appid": 3123540,
+    "name": "Lover's Enigma",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 11.99,
+    "publisher": "Okasan's Recipe",
+    "tags": []
+   }
+  }
+ },
  "steam-312450": {
   "hltb": {
    "at": "2026-10-23T17:05:35.870570+00:00",
@@ -389721,7 +391055,7 @@
  },
  "steam-3129930": {
   "hltb": {
-   "at": "2026-11-18T14:10:00.125318+00:00",
+   "at": "2026-11-28T14:24:22.443015+00:00",
    "v": null
   },
   "mc": {
@@ -392457,8 +393791,7 @@
  },
  "steam-3153020": {
   "hltb": {
-   "at": "2026-11-26T15:37:14.149203+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:20.474427+00:00",
    "v": null
   },
   "mc": {
@@ -393288,7 +394621,7 @@
  },
  "steam-3165500": {
   "hltb": {
-   "at": "2026-11-18T14:10:02.942585+00:00",
+   "at": "2026-11-28T14:25:09.155746+00:00",
    "v": null
   },
   "mc": {
@@ -399305,6 +400638,42 @@
    }
   }
  },
+ "steam-3215230": {
+  "hltb": {
+   "at": "2026-11-28T14:23:21.856530+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:11.084608+00:00",
+   "v": {
+    "genres": [
+     "2D Platformer"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "go-slimey-go",
+    "title": "Go Slimey Go!",
+    "user": null,
+    "userCount": null,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:15.032597+00:00",
+   "forced": 3215230,
+   "v": {
+    "appid": 3215230,
+    "name": "Go Slimey Go!",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "",
+    "tags": []
+   }
+  }
+ },
  "steam-3215660": {
   "hltb": {
    "at": "2026-11-26T15:35:40.425036+00:00",
@@ -400593,6 +401962,69 @@
    }
   }
  },
+ "steam-322500": {
+  "hltb": {
+   "at": "2026-11-28T14:25:22.309858+00:00",
+   "v": {
+    "comp": 20.1,
+    "extra": 5.1,
+    "id": 21723,
+    "main": 2.4,
+    "title": "SUPERHOT",
+    "year": 2016
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:26.246662+00:00",
+   "v": {
+    "genres": [
+     "FPS"
+    ],
+    "reviews": 96,
+    "score": 82,
+    "slug": "superhot",
+    "title": "SUPERHOT",
+    "user": 7.6,
+    "userCount": 1104,
+    "year": 2016
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:31.709059+00:00",
+   "forced": 322500,
+   "v": {
+    "appid": 322500,
+    "name": "SUPERHOT",
+    "neg": 2225,
+    "owners": "1,000,000 .. 2,000,000",
+    "pos": 25694,
+    "price": 24.99,
+    "publisher": "SUPERHOT Team",
+    "tags": [
+     "Action",
+     "FPS",
+     "Bullet Time",
+     "Time Manipulation",
+     "Indie",
+     "Singleplayer",
+     "First-Person",
+     "Shooter",
+     "Puzzle",
+     "Minimalist",
+     "Short",
+     "Difficult",
+     "Cyberpunk",
+     "Fast-Paced",
+     "Violent",
+     "Sci-fi",
+     "Casual",
+     "Gore",
+     "Adventure",
+     "Story Rich"
+    ]
+   }
+  }
+ },
  "steam-3226210": {
   "hltb": {
    "at": "2026-10-26T13:19:25.105355+00:00",
@@ -400823,8 +402255,7 @@
  },
  "steam-3227460": {
   "hltb": {
-   "at": "2026-11-26T15:42:10.425464+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:30.744500+00:00",
    "v": null
   },
   "mc": {
@@ -403731,6 +405162,68 @@
    }
   }
  },
+ "steam-3261010": {
+  "hltb": {
+   "at": "2026-11-28T14:26:21.723628+00:00",
+   "v": {
+    "comp": 11.1,
+    "extra": null,
+    "id": 158412,
+    "main": null,
+    "title": "East Trade Tycoon: Inheritance",
+    "year": 2024
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:28.977888+00:00",
+   "v": {
+    "genres": [
+     "Tycoon"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "east-trade-tycoon-inheritance",
+    "title": "East Trade Tycoon: Inheritance",
+    "user": null,
+    "userCount": 0,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:37.308258+00:00",
+   "forced": 3261010,
+   "v": {
+    "appid": 3261010,
+    "name": "East Trade Tycoon: Inheritance",
+    "neg": 119,
+    "owners": "100,000 .. 200,000",
+    "pos": 1759,
+    "price": 2.99,
+    "publisher": "PandaUpStudio",
+    "tags": [
+     "Casual",
+     "Simulation",
+     "Trading",
+     "2D",
+     "Cartoon",
+     "Historical",
+     "Open World",
+     "Inventory Management",
+     "RTS",
+     "Education",
+     "Life Sim",
+     "2D Platformer",
+     "Exploration",
+     "Immersive Sim",
+     "Cute",
+     "Relaxing",
+     "Management",
+     "Singleplayer",
+     "Free to Play"
+    ]
+   }
+  }
+ },
  "steam-32620": {
   "hltb": {
    "at": "2026-11-27T15:19:53.692336+00:00",
@@ -404334,8 +405827,7 @@
  },
  "steam-3269860": {
   "hltb": {
-   "at": "2026-11-26T15:37:13.495408+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:19.198486+00:00",
    "v": null
   },
   "mc": {
@@ -406745,7 +408237,7 @@
  },
  "steam-3295240": {
   "hltb": {
-   "at": "2026-11-26T15:31:57.853552+00:00",
+   "at": "2026-11-28T14:22:18.298530+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -411676,7 +413168,7 @@
  },
  "steam-3347620": {
   "hltb": {
-   "at": "2026-11-18T14:11:01.625808+00:00",
+   "at": "2026-11-28T14:26:21.687161+00:00",
    "v": null
   },
   "mc": {
@@ -414337,7 +415829,8 @@
  },
  "steam-3370100": {
   "hltb": {
-   "at": "2026-11-18T14:11:05.492684+00:00",
+   "at": "2026-11-28T14:26:30.725228+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -418039,7 +419532,7 @@
  },
  "steam-3398870": {
   "hltb": {
-   "at": "2026-11-26T15:40:04.448842+00:00",
+   "at": "2026-11-28T14:26:50.091147+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -420713,6 +422206,48 @@
    }
   }
  },
+ "steam-3419910": {
+  "hltb": {
+   "at": "2026-11-28T14:23:15.909042+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 178664,
+    "main": 2.5,
+    "title": "Light Up The Town",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:05.312531+00:00",
+   "v": {
+    "genres": [
+     "First-Person Adventure"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "light-up-the-town",
+    "title": "Light Up The Town",
+    "user": null,
+    "userCount": 2,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:10.564579+00:00",
+   "forced": 3419910,
+   "v": {
+    "appid": 3419910,
+    "name": "Light Up The Town",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 14.99,
+    "publisher": "Meadow Studios",
+    "tags": []
+   }
+  }
+ },
  "steam-342200": {
   "hltb": {
    "at": "2026-11-26T15:32:39.447159+00:00",
@@ -422024,7 +423559,7 @@
  },
  "steam-3435690": {
   "hltb": {
-   "at": "2026-11-27T00:05:50.801356+00:00",
+   "at": "2026-11-28T14:23:40.601112+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -427552,7 +429087,7 @@
  },
  "steam-3491230": {
   "hltb": {
-   "at": "2026-11-18T14:10:03.874580+00:00",
+   "at": "2026-11-28T14:25:09.347182+00:00",
    "v": null
   },
   "mc": {
@@ -427683,6 +429218,63 @@
     "price": 9.99,
     "publisher": "Surefire.Games",
     "tags": []
+   }
+  }
+ },
+ "steam-349220": {
+  "hltb": {
+   "at": "2026-11-28T14:26:29.548771+00:00",
+   "v": {
+    "comp": null,
+    "extra": 83.8,
+    "id": 27118,
+    "main": 13.7,
+    "title": "The Black Watchmen",
+    "year": 2015
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:32.726241+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "the-black-watchmen",
+    "title": "The Black Watchmen",
+    "user": 7.8,
+    "userCount": 6,
+    "year": 2015
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:43.893847+00:00",
+   "forced": 349220,
+   "v": {
+    "appid": 349220,
+    "name": "The Black Watchmen",
+    "neg": 68,
+    "owners": "20,000 .. 50,000",
+    "pos": 552,
+    "price": 9.99,
+    "publisher": "Alice & Smith",
+    "tags": [
+     "Puzzle",
+     "Indie",
+     "RPG",
+     "Horror",
+     "Adventure",
+     "Conspiracy",
+     "Mystery",
+     "Massively Multiplayer",
+     "Psychological Horror",
+     "Atmospheric",
+     "Difficult",
+     "Hacking",
+     "Lovecraftian",
+     "Detective"
+    ]
    }
   }
  },
@@ -430523,8 +432115,7 @@
  },
  "steam-3529670": {
   "hltb": {
-   "at": "2026-11-26T15:36:54.182265+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:18.242991+00:00",
    "v": null
   },
   "mc": {
@@ -433444,7 +435035,7 @@
  },
  "steam-3560990": {
   "hltb": {
-   "at": "2026-11-26T15:36:11.343929+00:00",
+   "at": "2026-11-28T14:24:25.695012+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -433982,7 +435573,7 @@
  },
  "steam-3566070": {
   "hltb": {
-   "at": "2026-11-18T14:08:47.020267+00:00",
+   "at": "2026-11-28T14:22:08.649942+00:00",
    "v": null
   },
   "mc": {
@@ -437777,7 +439368,7 @@
  },
  "steam-3601790": {
   "hltb": {
-   "at": "2026-11-27T00:05:51.685920+00:00",
+   "at": "2026-11-28T14:23:41.862410+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -438222,8 +439813,7 @@
  },
  "steam-3604800": {
   "hltb": {
-   "at": "2026-11-26T15:31:57.463805+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:17.665221+00:00",
    "v": null
   },
   "mc": {
@@ -439133,6 +440723,69 @@
    }
   }
  },
+ "steam-361280": {
+  "hltb": {
+   "at": "2026-11-28T14:25:22.315863+00:00",
+   "v": {
+    "comp": 23.9,
+    "extra": 11.4,
+    "id": 10700,
+    "main": 7.7,
+    "title": "Turmoil",
+    "year": 2016
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:26.351771+00:00",
+   "v": {
+    "genres": [
+     "Tycoon"
+    ],
+    "reviews": 4,
+    "score": 73,
+    "slug": "turmoil",
+    "title": "Turmoil",
+    "user": 7.3,
+    "userCount": 112,
+    "year": 2016
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:32.794377+00:00",
+   "forced": 361280,
+   "v": {
+    "appid": 361280,
+    "name": "Turmoil",
+    "neg": 945,
+    "owners": "1,000,000 .. 2,000,000",
+    "pos": 12287,
+    "price": 12.99,
+    "publisher": "Gamious",
+    "tags": [
+     "Management",
+     "Mining",
+     "Strategy",
+     "Time Management",
+     "Resource Management",
+     "Turn-Based Strategy",
+     "Multiplayer",
+     "Relaxing",
+     "Singleplayer",
+     "Asynchronous Multiplayer",
+     "2D",
+     "Capitalism",
+     "Economy",
+     "Simulation",
+     "Turn-Based Tactics",
+     "Indie",
+     "Real Time Tactics",
+     "Historical",
+     "PvE",
+     "PvP"
+    ]
+   }
+  }
+ },
  "steam-361320": {
   "hltb": {
    "at": "2026-10-26T13:52:41.080095+00:00",
@@ -439447,7 +441100,7 @@
  },
  "steam-3619760": {
   "hltb": {
-   "at": "2026-11-18T14:10:02.080612+00:00",
+   "at": "2026-11-28T14:25:19.369073+00:00",
    "v": null
   },
   "mc": {
@@ -439636,7 +441289,8 @@
  },
  "steam-3620740": {
   "hltb": {
-   "at": "2026-11-18T14:10:01.813832+00:00",
+   "at": "2026-11-28T14:24:45.650324+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -439832,8 +441486,7 @@
  },
  "steam-3626760": {
   "hltb": {
-   "at": "2026-11-26T15:41:27.173922+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:27.759985+00:00",
    "v": null
   },
   "mc": {
@@ -442199,6 +443852,48 @@
    }
   }
  },
+ "steam-3652650": {
+  "hltb": {
+   "at": "2026-11-28T14:24:21.135027+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 173371,
+    "main": null,
+    "title": "Love Begins With Goodbye",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:21.898505+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "love-begins-with-goodbye",
+    "title": "Love Begins With Goodbye",
+    "user": null,
+    "userCount": 0,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:21.684373+00:00",
+   "forced": 3652650,
+   "v": {
+    "appid": 3652650,
+    "name": "Love Begins With Goodbye",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 15.99,
+    "publisher": "大王工作室, 框嗒网络",
+    "tags": []
+   }
+  }
+ },
  "steam-365300": {
   "hltb": {
    "at": "2026-10-23T12:30:05.491163+00:00",
@@ -442724,7 +444419,7 @@
  },
  "steam-365670": {
   "hltb": {
-   "at": "2026-11-26T15:43:12.612764+00:00",
+   "at": "2026-11-28T14:27:54.785041+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -443452,8 +445147,7 @@
  },
  "steam-3666080": {
   "hltb": {
-   "at": "2026-11-26T15:33:44.279131+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:17.971789+00:00",
    "v": null
   },
   "mc": {
@@ -443546,6 +445240,48 @@
      "PvP",
      "Physics"
     ]
+   }
+  }
+ },
+ "steam-3667150": {
+  "hltb": {
+   "at": "2026-11-28T14:25:14.597895+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 180924,
+    "main": null,
+    "title": "Mech Builder 3D",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:23.532595+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "mech-builder-3d",
+    "title": "Mech Builder 3D",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:26.160681+00:00",
+   "forced": 3667150,
+   "v": {
+    "appid": 3667150,
+    "name": "Mech Builder 3D",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 14.99,
+    "publisher": "Don Pachi",
+    "tags": []
    }
   }
  },
@@ -444577,7 +446313,8 @@
  },
  "steam-3676850": {
   "hltb": {
-   "at": "2026-11-18T14:10:59.091675+00:00",
+   "at": "2026-11-28T14:25:47.506027+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -445253,8 +446990,7 @@
  },
  "steam-3685900": {
   "hltb": {
-   "at": "2026-11-26T15:40:24.522703+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:10.051091+00:00",
    "v": null
   },
   "mc": {
@@ -452141,9 +453877,51 @@
    }
   }
  },
+ "steam-3777020": {
+  "hltb": {
+   "at": "2026-11-28T14:25:14.586759+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 176884,
+    "main": 3.1,
+    "title": "Service With a Shotgun",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:23.434864+00:00",
+   "v": {
+    "genres": [
+     "Defense"
+    ],
+    "reviews": 3,
+    "score": null,
+    "slug": "service-with-a-shotgun",
+    "title": "Service with a Shotgun",
+    "user": null,
+    "userCount": 0,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:25.019883+00:00",
+   "forced": 3777020,
+   "v": {
+    "appid": 3777020,
+    "name": "Service with a Shotgun",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 6.7,
+    "publisher": "Silver Lining Interactive",
+    "tags": []
+   }
+  }
+ },
  "steam-3777060": {
   "hltb": {
-   "at": "2026-11-26T15:43:11.857644+00:00",
+   "at": "2026-11-28T14:27:34.813269+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -453064,8 +454842,7 @@
  },
  "steam-3788120": {
   "hltb": {
-   "at": "2026-11-26T15:35:08.663686+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:18.785611+00:00",
    "v": null
   },
   "mc": {
@@ -453289,8 +455066,7 @@
  },
  "steam-3793930": {
   "hltb": {
-   "at": "2026-11-26T15:30:53.065922+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:22:11.524361+00:00",
    "v": null
   },
   "mc": {
@@ -456342,8 +458118,7 @@
  },
  "steam-3831660": {
   "hltb": {
-   "at": "2026-11-26T15:39:20.944518+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:25.701175+00:00",
    "v": null
   },
   "mc": {
@@ -456625,7 +458400,7 @@
  },
  "steam-3834120": {
   "hltb": {
-   "at": "2026-11-18T14:08:48.675459+00:00",
+   "at": "2026-11-28T14:22:12.661661+00:00",
    "v": null
   },
   "mc": {
@@ -461281,8 +463056,7 @@
  },
  "steam-3894790": {
   "hltb": {
-   "at": "2026-11-26T15:42:30.057832+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:31.342190+00:00",
    "v": null
   },
   "mc": {
@@ -462086,8 +463860,7 @@
  },
  "steam-3902830": {
   "hltb": {
-   "at": "2026-11-26T15:33:45.925599+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:19.307999+00:00",
    "v": null
   },
   "mc": {
@@ -462890,6 +464663,59 @@
      "Isometric",
      "Diplomacy",
      "Alternate History"
+    ]
+   }
+  }
+ },
+ "steam-391000": {
+  "hltb": {
+   "at": "2026-11-28T14:24:23.171074+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 47463,
+    "main": null,
+    "title": "Farm Frenzy Collection",
+    "year": 2015
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:22.960314+00:00",
+   "v": {
+    "genres": [
+     "Compilation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "farm-frenzy-collection",
+    "title": "Farm Frenzy Collection",
+    "user": null,
+    "userCount": 1,
+    "year": 2015
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:23.941089+00:00",
+   "forced": 391000,
+   "v": {
+    "appid": 391000,
+    "name": "Farm Frenzy Collection",
+    "neg": 29,
+    "owners": "20,000 .. 50,000",
+    "pos": 530,
+    "price": 19.99,
+    "publisher": "ESDigital Games",
+    "tags": [
+     "Casual",
+     "Strategy",
+     "Simulation",
+     "Indie",
+     "Adventure",
+     "Time Management",
+     "Female Protagonist",
+     "Atmospheric",
+     "Farming",
+     "Classic"
     ]
    }
   }
@@ -464458,7 +466284,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-18T14:07:51.951544+00:00",
+   "at": "2026-11-28T14:21:12.675709+00:00",
    "v": null
   },
   "steam": {
@@ -465707,6 +467533,48 @@
     "pos": 0,
     "price": 9.99,
     "publisher": "URAYAHA.TECH",
+    "tags": []
+   }
+  }
+ },
+ "steam-3947490": {
+  "hltb": {
+   "at": "2026-11-28T14:23:11.580533+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 191959,
+    "main": null,
+    "title": "Chicken Fren",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:02.123961+00:00",
+   "v": {
+    "genres": [
+     "Action"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "chicken-fren",
+    "title": "Chicken Fren",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:03.907193+00:00",
+   "forced": 3947490,
+   "v": {
+    "appid": 3947490,
+    "name": "Chicken Fren",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Iron Cock Studios",
     "tags": []
    }
   }
@@ -467334,8 +469202,7 @@
  },
  "steam-3967820": {
   "hltb": {
-   "at": "2026-11-26T15:37:15.445402+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:25:20.591873+00:00",
    "v": null
   },
   "mc": {
@@ -472285,7 +474152,8 @@
  },
  "steam-403430": {
   "hltb": {
-   "at": "2026-11-18T14:10:58.669669+00:00",
+   "at": "2026-11-28T14:25:27.878503+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -477951,6 +479819,48 @@
    }
   }
  },
+ "steam-4119420": {
+  "hltb": {
+   "at": "2026-11-28T14:22:58.562664+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 184246,
+    "main": null,
+    "title": "Evitania Online",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:01.413720+00:00",
+   "v": {
+    "genres": [
+     "MMORPG"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "evitania-online",
+    "title": "Evitania Online",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:01.682827+00:00",
+   "forced": 4119420,
+   "v": {
+    "appid": 4119420,
+    "name": "Evitania Online - Idle RPG",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Disruptive Blast",
+    "tags": []
+   }
+  }
+ },
  "steam-411960": {
   "hltb": {
    "at": "2026-11-24T16:02:01.244225+00:00",
@@ -480104,7 +482014,7 @@
  },
  "steam-4152310": {
   "hltb": {
-   "at": "2026-11-18T14:08:55.175392+00:00",
+   "at": "2026-11-28T14:24:12.218028+00:00",
    "v": null
   },
   "mc": {
@@ -481334,8 +483244,7 @@
  },
  "steam-4169820": {
   "hltb": {
-   "at": "2026-11-26T15:33:01.067787+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:13.310795+00:00",
    "v": null
   },
   "mc": {
@@ -482646,6 +484555,41 @@
     "pos": 0,
     "price": 9.99,
     "publisher": "Melt, Mister Jägger",
+    "tags": []
+   }
+  }
+ },
+ "steam-4193300": {
+  "hltb": {
+   "at": "2026-11-28T14:26:28.268104+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:32.146920+00:00",
+   "v": {
+    "genres": [
+     "Strategy"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "fleshborn",
+    "title": "Fleshborn",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:41.687734+00:00",
+   "forced": 4193300,
+   "v": {
+    "appid": 4193300,
+    "name": "Fleshborn",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Castitatis Games",
     "tags": []
    }
   }
@@ -486193,9 +488137,15 @@
  },
  "steam-4253570": {
   "hltb": {
-   "at": "2026-11-27T00:05:31.649143+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:23:16.049315+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 187744,
+    "main": null,
+    "title": "Reshine",
+    "year": 2026
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:29.748370+00:00",
@@ -486834,7 +488784,7 @@
  },
  "steam-4264230": {
   "hltb": {
-   "at": "2026-11-18T14:08:49.512724+00:00",
+   "at": "2026-11-28T14:22:13.677469+00:00",
    "v": null
   },
   "mc": {
@@ -487517,8 +489467,7 @@
  },
  "steam-4272720": {
   "hltb": {
-   "at": "2026-11-26T15:34:05.891773+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:19.950709+00:00",
    "v": null
   },
   "mc": {
@@ -487875,8 +489824,7 @@
  },
  "steam-4280860": {
   "hltb": {
-   "at": "2026-11-26T15:39:21.813369+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:26.335831+00:00",
    "v": null
   },
   "mc": {
@@ -488289,7 +490237,7 @@
  },
  "steam-4286410": {
   "hltb": {
-   "at": "2026-11-18T14:08:55.841374+00:00",
+   "at": "2026-11-28T14:24:13.612492+00:00",
    "v": null
   },
   "mc": {
@@ -490032,8 +491980,7 @@
  },
  "steam-4309030": {
   "hltb": {
-   "at": "2026-11-26T15:33:00.880342+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:12.853739+00:00",
    "v": null
   },
   "mc": {
@@ -490671,8 +492618,7 @@
  },
  "steam-4315830": {
   "hltb": {
-   "at": "2026-11-27T00:07:55.862022+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:28.976664+00:00",
    "v": null
   },
   "mc": {
@@ -490900,8 +492846,15 @@
  },
  "steam-4318080": {
   "hltb": {
-   "at": "2026-11-18T14:08:53.910579+00:00",
-   "v": null
+   "at": "2026-11-28T14:24:00.732890+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 193692,
+    "main": null,
+    "title": "ALTEREDBLOOD+ [AB+]",
+    "year": 2026
+   }
   },
   "mc": {
    "at": "2026-11-08T12:04:16.139127+00:00",
@@ -491022,8 +492975,7 @@
  },
  "steam-4321500": {
   "hltb": {
-   "at": "2026-11-26T15:38:18.791668+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:18.520305+00:00",
    "v": null
   },
   "mc": {
@@ -492929,7 +494881,7 @@
  },
  "steam-4356780": {
   "hltb": {
-   "at": "2026-11-18T14:11:00.763454+00:00",
+   "at": "2026-11-28T14:26:20.551141+00:00",
    "v": null
   },
   "mc": {
@@ -493296,9 +495248,15 @@
  },
  "steam-4362170": {
   "hltb": {
-   "at": "2026-11-26T15:39:00.849920+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:26:24.247320+00:00",
+   "v": {
+    "comp": 4.0,
+    "extra": null,
+    "id": 193509,
+    "main": 3.0,
+    "title": "Feed The Forest",
+    "year": 2026
+   }
   },
   "mc": {
    "at": "2026-11-05T13:23:08.264426+00:00",
@@ -496107,8 +498065,7 @@
  },
  "steam-4423640": {
   "hltb": {
-   "at": "2026-11-26T15:35:08.221499+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:17.625175+00:00",
    "v": null
   },
   "mc": {
@@ -497151,8 +499108,7 @@
  },
  "steam-445040": {
   "hltb": {
-   "at": "2026-11-26T15:35:08.086450+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:24:17.514247+00:00",
    "v": null
   },
   "mc": {
@@ -497474,9 +499430,15 @@
  },
  "steam-4458830": {
   "hltb": {
-   "at": "2026-11-26T15:30:33.988389+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:22:08.492647+00:00",
+   "v": {
+    "comp": 1.0,
+    "extra": null,
+    "id": 186454,
+    "main": null,
+    "title": "Hypnophobia; From Your Shadow",
+    "year": 2026
+   }
   },
   "mc": {
    "at": "2026-10-23T14:59:51.736799+00:00",
@@ -498434,8 +500396,7 @@
  },
  "steam-4483120": {
   "hltb": {
-   "at": "2026-11-26T15:39:02.052713+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:24.344150+00:00",
    "v": null
   },
   "mc": {
@@ -501726,6 +503687,48 @@
    }
   }
  },
+ "steam-4557490": {
+  "hltb": {
+   "at": "2026-11-28T14:24:18.819170+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 188035,
+    "main": null,
+    "title": "DarkStone Restoration",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:15.846662+00:00",
+   "v": {
+    "genres": [
+     "Action RPG"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "darkstone-restoration",
+    "title": "DarkStone Restoration",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:19.489417+00:00",
+   "forced": 4557490,
+   "v": {
+    "appid": 4557490,
+    "name": "DarkStone Restoration",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 10.99,
+    "publisher": "Paul Cuisset",
+    "tags": []
+   }
+  }
+ },
  "steam-4559800": {
   "hltb": {
    "at": "2026-11-27T15:16:50.056917+00:00",
@@ -503886,7 +505889,7 @@
  },
  "steam-460630": {
   "hltb": {
-   "at": "2026-11-26T15:36:11.220419+00:00",
+   "at": "2026-11-28T14:24:25.535450+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -510814,8 +512817,7 @@
  },
  "steam-4809400": {
   "hltb": {
-   "at": "2026-11-26T15:32:41.162923+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:10.648317+00:00",
    "v": null
   },
   "mc": {
@@ -514196,8 +516198,7 @@
  },
  "steam-491330": {
   "hltb": {
-   "at": "2026-11-26T15:39:00.475339+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:24.025712+00:00",
    "v": null
   },
   "mc": {
@@ -519504,6 +521505,41 @@
    }
   }
  },
+ "steam-5052710": {
+  "hltb": {
+   "at": "2026-11-28T14:23:18.007766+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:05.974455+00:00",
+   "v": {
+    "genres": [
+     "Third Person Shooter"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "lucky-me",
+    "title": "Lucky Me",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:12.798608+00:00",
+   "forced": 5052710,
+   "v": {
+    "appid": 5052710,
+    "name": "lucky me",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Mountain&Sea Studio, Jilin miaomiao",
+    "tags": []
+   }
+  }
+ },
  "steam-505640": {
   "hltb": {
    "at": "2026-11-10T13:38:57.512852+00:00",
@@ -524347,7 +526383,8 @@
  },
  "steam-5220090": {
   "hltb": {
-   "at": "2026-11-18T14:10:01.127941+00:00",
+   "at": "2026-11-28T14:24:45.494104+00:00",
+   "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
   "mc": {
@@ -527688,8 +529725,7 @@
  },
  "steam-5365570": {
   "hltb": {
-   "at": "2026-11-26T15:34:04.803376+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:23:18.572945+00:00",
    "v": null
   },
   "mc": {
@@ -528033,6 +530069,41 @@
    }
   }
  },
+ "steam-5391260": {
+  "hltb": {
+   "at": "2026-11-28T14:24:14.857353+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:12.335766+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "fish-it-sort-the-aquarium-shop",
+    "title": "Fish It!: Sort the Aquarium Shop",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:17.261093+00:00",
+   "forced": 5391260,
+   "v": {
+    "appid": 5391260,
+    "name": "Fish It!: Sort the Aquarium Shop",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Cup Cup Games",
+    "tags": []
+   }
+  }
+ },
  "steam-539470": {
   "hltb": {
    "at": "2026-10-23T12:30:13.782301+00:00",
@@ -528093,6 +530164,41 @@
      "Gore",
      "Difficult"
     ]
+   }
+  }
+ },
+ "steam-5395920": {
+  "hltb": {
+   "at": "2026-11-28T14:25:20.854121+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:25.171236+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "frog-collector",
+    "title": "Frog Collector",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:29.951083+00:00",
+   "forced": 5395920,
+   "v": {
+    "appid": 5395920,
+    "name": "Frog Collector",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "TidyMage",
+    "tags": []
    }
   }
  },
@@ -528840,6 +530946,58 @@
    }
   }
  },
+ "steam-544390": {
+  "hltb": {
+   "at": "2026-11-28T14:26:22.020847+00:00",
+   "v": {
+    "comp": 28.1,
+    "extra": 22.2,
+    "id": 57805,
+    "main": 6.8,
+    "title": "Nite Team 4",
+    "year": 2018
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:29.951172+00:00",
+   "v": {
+    "genres": [
+     "Real-Time Strategy"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "nite-team-4",
+    "title": "NITE Team 4",
+    "user": 8.5,
+    "userCount": 6,
+    "year": 2018
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:38.349084+00:00",
+   "forced": 544390,
+   "v": {
+    "appid": 544390,
+    "name": "NITE Team 4 - Military Hacking Division",
+    "neg": 100,
+    "owners": "50,000 .. 100,000",
+    "pos": 923,
+    "price": 19.99,
+    "publisher": "Alice & Smith",
+    "tags": [
+     "Hacking",
+     "Simulation",
+     "Strategy",
+     "Indie",
+     "Adventure",
+     "Military",
+     "Puzzle",
+     "Multiplayer",
+     "Singleplayer"
+    ]
+   }
+  }
+ },
  "steam-544810": {
   "hltb": {
    "at": "2026-10-23T12:23:53.842560+00:00",
@@ -529066,8 +531224,15 @@
  },
  "steam-5455340": {
   "hltb": {
-   "at": "2026-11-18T14:12:10.605640+00:00",
-   "v": null
+   "at": "2026-11-28T14:26:28.983557+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 193990,
+    "main": 1.4,
+    "title": "Punch The Walls",
+    "year": 2026
+   }
   },
   "mc": {
    "at": "2026-11-18T14:08:25.186321+00:00",
@@ -529254,7 +531419,7 @@
  },
  "steam-545960": {
   "hltb": {
-   "at": "2026-11-26T15:40:03.050979+00:00",
+   "at": "2026-11-28T14:26:49.617598+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -543090,7 +545255,7 @@
  },
  "steam-6030": {
   "hltb": {
-   "at": "2026-11-26T15:37:57.464112+00:00",
+   "at": "2026-11-28T14:25:26.822926+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -549676,6 +551841,69 @@
      "Soundtrack",
      "Early Access",
      "Bullet Hell"
+    ]
+   }
+  }
+ },
+ "steam-632470": {
+  "hltb": {
+   "at": "2026-11-28T14:25:21.598541+00:00",
+   "v": {
+    "comp": 48.5,
+    "extra": 33.3,
+    "id": 57335,
+    "main": 23.7,
+    "title": "Disco Elysium",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:26.135017+00:00",
+   "v": {
+    "genres": [
+     "Western RPG"
+    ],
+    "reviews": 31,
+    "score": 89,
+    "slug": "disco-elysium-the-final-cut",
+    "title": "Disco Elysium: The Final Cut",
+    "user": 8.4,
+    "userCount": 2226,
+    "year": 2021
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:30.590467+00:00",
+   "forced": 632470,
+   "v": {
+    "appid": 632470,
+    "name": "Disco Elysium - The Final Cut",
+    "neg": 8854,
+    "owners": "2,000,000 .. 5,000,000",
+    "pos": 110883,
+    "price": 39.99,
+    "publisher": "ZA/UM",
+    "tags": [
+     "RPG",
+     "Story Rich",
+     "Choices Matter",
+     "Detective",
+     "Isometric",
+     "Atmospheric",
+     "Singleplayer",
+     "Point & Click",
+     "CRPG",
+     "Noir",
+     "Surreal",
+     "Visual Novel",
+     "Exploration",
+     "Funny",
+     "Adventure",
+     "Indie",
+     "Open World",
+     "Character Customization",
+     "Sexual Content",
+     "Great Soundtrack"
     ]
    }
   }
@@ -560581,6 +562809,69 @@
    }
   }
  },
+ "steam-689900": {
+  "hltb": {
+   "at": "2026-11-28T14:25:17.381690+00:00",
+   "v": {
+    "comp": 6.7,
+    "extra": 6.5,
+    "id": 50478,
+    "main": 5.1,
+    "title": "Darkestville Castle",
+    "year": 2017
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:24.820068+00:00",
+   "v": {
+    "genres": [
+     "Point-and-Click"
+    ],
+    "reviews": 16,
+    "score": 70,
+    "slug": "darkestville-castle",
+    "title": "Darkestville Castle",
+    "user": 8.4,
+    "userCount": 5,
+    "year": 2020
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:28.358331+00:00",
+   "forced": 689900,
+   "v": {
+    "appid": 689900,
+    "name": "Darkestville Castle",
+    "neg": 40,
+    "owners": "50,000 .. 100,000",
+    "pos": 602,
+    "price": 14.99,
+    "publisher": "ESDigital Games",
+    "tags": [
+     "Point & Click",
+     "Adventure",
+     "Hidden Object",
+     "Villain Protagonist",
+     "Cartoony",
+     "Hand-drawn",
+     "Funny",
+     "2D",
+     "Puzzle",
+     "Story Rich",
+     "Third Person",
+     "Dialogue Heavy",
+     "Demons",
+     "Comedy",
+     "Atmospheric",
+     "Singleplayer",
+     "Dark Humor",
+     "Classic",
+     "Great Soundtrack",
+     "Indie"
+    ]
+   }
+  }
+ },
  "steam-690420": {
   "hltb": {
    "at": "2026-11-19T14:36:46.103848+00:00",
@@ -561115,8 +563406,7 @@
  },
  "steam-694370": {
   "hltb": {
-   "at": "2026-11-26T15:40:24.608619+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:10.718049+00:00",
    "v": null
   },
   "mc": {
@@ -565973,9 +568263,15 @@
  },
  "steam-729000": {
   "hltb": {
-   "at": "2026-11-27T00:06:33.283524+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:23.590799+00:00",
+   "v": {
+    "comp": 11.9,
+    "extra": 11.4,
+    "id": 97920,
+    "main": 11.2,
+    "title": "Wytchwood",
+    "year": 2021
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:34.665680+00:00",
@@ -574922,8 +577218,7 @@
  },
  "steam-777470": {
   "hltb": {
-   "at": "2026-11-26T15:41:27.308732+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:27.782218+00:00",
    "v": null
   },
   "mc": {
@@ -577746,7 +580041,7 @@
  },
  "steam-7940": {
   "hltb": {
-   "at": "2026-11-18T14:10:04.776622+00:00",
+   "at": "2026-11-28T14:25:16.005445+00:00",
    "v": null
   },
   "mc": {
@@ -579742,8 +582037,7 @@
  },
  "steam-806740": {
   "hltb": {
-   "at": "2026-11-26T15:39:21.988742+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:26:26.867686+00:00",
    "v": null
   },
   "mc": {
@@ -583848,8 +586142,7 @@
  },
  "steam-839200": {
   "hltb": {
-   "at": "2026-10-23T17:02:59.721401+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:28:17.848079+00:00",
    "v": null
   },
   "mc": {
@@ -585858,9 +588151,15 @@
  },
  "steam-850000": {
   "hltb": {
-   "at": "2026-11-27T00:07:56.557585+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:27:25.430376+00:00",
+   "v": {
+    "comp": 17.0,
+    "extra": 12.1,
+    "id": 59433,
+    "main": 12.0,
+    "title": "Noel The Mortal Fate S1-7",
+    "year": 2018
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:53.000247+00:00",
@@ -587245,8 +589544,7 @@
  },
  "steam-857940": {
   "hltb": {
-   "at": "2026-11-26T15:41:07.571641+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:26.557420+00:00",
    "v": null
   },
   "mc": {
@@ -589156,7 +591454,7 @@
  },
  "steam-869840": {
   "hltb": {
-   "at": "2026-11-26T15:35:50.022635+00:00",
+   "at": "2026-11-28T14:24:23.634795+00:00",
    "err": "HLTB-Abfrage fehlgeschlagen",
    "v": null
   },
@@ -590167,6 +592465,69 @@
    }
   }
  },
+ "steam-877810": {
+  "hltb": {
+   "at": "2026-11-28T14:24:21.794393+00:00",
+   "v": {
+    "comp": 11.3,
+    "extra": 10.3,
+    "id": 69583,
+    "main": 8.3,
+    "title": "Anodyne 2: Return to Dust",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:22.586172+00:00",
+   "v": {
+    "genres": [
+     "3D Platformer"
+    ],
+    "reviews": 6,
+    "score": 77,
+    "slug": "anodyne-2-return-to-dust",
+    "title": "Anodyne 2: Return to Dust",
+    "user": 8.2,
+    "userCount": 14,
+    "year": 2021
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:22.819789+00:00",
+   "forced": 877810,
+   "v": {
+    "appid": 877810,
+    "name": "Anodyne 2: Return to Dust",
+    "neg": 39,
+    "owners": "20,000 .. 50,000",
+    "pos": 704,
+    "price": 19.99,
+    "publisher": "Analgesic Productions",
+    "tags": [
+     "Female Protagonist",
+     "Story Rich",
+     "Atmospheric",
+     "Surreal",
+     "Exploration",
+     "LGBTQ+",
+     "3D Platformer",
+     "Adventure",
+     "Pixel Graphics",
+     "Platformer",
+     "2D",
+     "3D",
+     "Indie",
+     "Soundtrack",
+     "Fantasy",
+     "Singleplayer",
+     "Controller",
+     "RPG",
+     "Great Soundtrack",
+     "Retro"
+    ]
+   }
+  }
+ },
  "steam-8790": {
   "hltb": {
    "at": "2026-10-26T13:13:51.626062+00:00",
@@ -590540,6 +592901,49 @@
      "Physics",
      "Gun Customization",
      "Bullet Time"
+    ]
+   }
+  }
+ },
+ "steam-880950": {
+  "hltb": {
+   "at": "2026-11-28T14:23:14.468983+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:04.443791+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:07.246611+00:00",
+   "forced": 880950,
+   "v": {
+    "appid": 880950,
+    "name": "Maitetsu:Pure Station",
+    "neg": 120,
+    "owners": "100,000 .. 200,000",
+    "pos": 3460,
+    "price": 24.99,
+    "publisher": "HIKARI FIELD",
+    "tags": [
+     "Sexual Content",
+     "Anime",
+     "Mature",
+     "Visual Novel",
+     "Nudity",
+     "FPS",
+     "NSFW",
+     "Dating Sim",
+     "Adventure",
+     "Cute",
+     "Story Rich",
+     "First-Person",
+     "Trains",
+     "Simulation",
+     "Shooter",
+     "Hentai",
+     "Great Soundtrack",
+     "World War II"
     ]
    }
   }
@@ -593320,6 +595724,69 @@
      "Dating Sim",
      "Souls-like",
      "Adventure"
+    ]
+   }
+  }
+ },
+ "steam-900270": {
+  "hltb": {
+   "at": "2026-11-28T14:23:15.705416+00:00",
+   "v": {
+    "comp": 12.2,
+    "extra": 8.4,
+    "id": 67962,
+    "main": 6.6,
+    "title": "Reventure",
+    "year": 2019
+   }
+  },
+  "mc": {
+   "at": "2026-11-28T14:21:05.106770+00:00",
+   "v": {
+    "genres": [
+     "Open-World Action"
+    ],
+    "reviews": 7,
+    "score": 83,
+    "slug": "reventure",
+    "title": "Reventure",
+    "user": 7.7,
+    "userCount": 63,
+    "year": 2019
+   }
+  },
+  "steam": {
+   "at": "2026-11-28T14:21:09.458752+00:00",
+   "forced": 900270,
+   "v": {
+    "appid": 900270,
+    "name": "Reventure",
+    "neg": 472,
+    "owners": "500,000 .. 1,000,000",
+    "pos": 8752,
+    "price": 12.34,
+    "publisher": "Pixelatto",
+    "tags": [
+     "Adventure",
+     "Indie",
+     "Pixel Graphics",
+     "Multiple Endings",
+     "Comedy",
+     "2D",
+     "Platformer",
+     "Singleplayer",
+     "Dark Humor",
+     "Exploration",
+     "Choose Your Own Adventure",
+     "Nonlinear",
+     "Retro",
+     "Metroidvania",
+     "Violent",
+     "Puzzle-Platformer",
+     "Choices Matter",
+     "Dark Comedy",
+     "Great Soundtrack",
+     "Mystery Dungeon"
     ]
    }
   }
@@ -599042,7 +601509,7 @@
  },
  "steam-938810": {
   "hltb": {
-   "at": "2026-11-18T14:08:50.437439+00:00",
+   "at": "2026-11-28T14:22:14.652018+00:00",
    "v": null
   },
   "mc": {
@@ -601641,9 +604108,15 @@
  },
  "steam-954740": {
   "hltb": {
-   "at": "2026-11-27T00:06:53.537772+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
-   "v": null
+   "at": "2026-11-28T14:25:25.873789+00:00",
+   "v": {
+    "comp": 16.6,
+    "extra": 13.1,
+    "id": 71948,
+    "main": 9.7,
+    "title": "Terminator: Resistance",
+    "year": 2019
+   }
   },
   "mc": {
    "at": "2026-11-27T00:04:37.520042+00:00",
@@ -609406,8 +611879,7 @@
  },
  "steam-997700": {
   "hltb": {
-   "at": "2026-11-27T00:07:35.587226+00:00",
-   "err": "HLTB-Abfrage fehlgeschlagen",
+   "at": "2026-11-28T14:27:21.676879+00:00",
    "v": null
   },
   "mc": {
