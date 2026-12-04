@@ -534364,6 +534364,41 @@
    }
   }
  },
+ "steam-5152560": {
+  "hltb": {
+   "at": "2026-12-04T08:54:23.464968+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-04T08:54:23.464371+00:00",
+   "v": {
+    "genres": [
+     "Virtual Life"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "quadrillion-carrots",
+    "title": "Quadrillion Carrots",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-12-04T08:54:23.465263+00:00",
+   "forced": 5152560,
+   "v": {
+    "appid": 5152560,
+    "name": "Quadrillion Carrots",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Own It Interactive",
+    "tags": []
+   }
+  }
+ },
  "steam-515260": {
   "hltb": {
    "at": "2026-11-10T13:38:55.558612+00:00",
