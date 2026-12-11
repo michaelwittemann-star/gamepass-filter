@@ -102444,7 +102444,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-07T11:53:16.851016+00:00",
+   "at": "2026-12-11T07:52:09.122948+00:00",
    "v": null
   },
   "steam": {
@@ -145482,6 +145482,69 @@
    }
   }
  },
+ "steam-1282270": {
+  "hltb": {
+   "at": "2026-12-11T07:52:10.079329+00:00",
+   "v": {
+    "comp": 140.2,
+    "extra": null,
+    "id": 152337,
+    "main": 5.2,
+    "title": "Strinova",
+    "year": 2024
+   }
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:10.844578+00:00",
+   "v": {
+    "genres": [
+     "Tactical Third Person Shooter"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "strinova",
+    "title": "Strinova",
+    "user": 7.1,
+    "userCount": 21,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:12.590771+00:00",
+   "forced": 1282270,
+   "v": {
+    "appid": 1282270,
+    "name": "Strinova",
+    "neg": 8118,
+    "owners": "2,000,000 .. 5,000,000",
+    "pos": 23255,
+    "price": null,
+    "publisher": "iDreamSky",
+    "tags": [
+     "Free to Play",
+     "Anime",
+     "Third-Person Shooter",
+     "Sexual Content",
+     "Hero Shooter",
+     "Shooter",
+     "FPS",
+     "Multiplayer",
+     "PvP",
+     "Action",
+     "Third Person",
+     "Team-Based",
+     "e-sports",
+     "Online Co-Op",
+     "Female Protagonist",
+     "3D",
+     "Co-op",
+     "Real Time Tactics",
+     "Casual",
+     "2D"
+    ]
+   }
+  }
+ },
  "steam-1282730": {
   "hltb": {
    "at": "2026-11-27T00:06:32.244924+00:00",
@@ -147937,6 +148000,69 @@
    }
   }
  },
+ "steam-1292630": {
+  "hltb": {
+   "at": "2026-12-11T07:52:10.172077+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 81898,
+    "main": null,
+    "title": "3on3 FreeStyle: Rebound",
+    "year": 2020
+   }
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:11.661465+00:00",
+   "v": {
+    "genres": [
+     "Basketball"
+    ],
+    "reviews": 3,
+    "score": null,
+    "slug": "3on3-freestyle",
+    "title": "3on3 Freestyle",
+    "user": 5.4,
+    "userCount": 16,
+    "year": 2018
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:13.726320+00:00",
+   "forced": 1292630,
+   "v": {
+    "appid": 1292630,
+    "name": "3on3 FreeStyle: Rebound",
+    "neg": 1718,
+    "owners": "0 .. 20,000",
+    "pos": 2789,
+    "price": null,
+    "publisher": "Joycity",
+    "tags": [
+     "Basketball",
+     "Team-Based",
+     "PvP",
+     "Third-Person Shooter",
+     "Online Co-Op",
+     "3D",
+     "Arcade",
+     "Free to Play",
+     "Singleplayer",
+     "Shooter",
+     "Strategy",
+     "Multiplayer",
+     "Action",
+     "e-sports",
+     "Sports",
+     "Character Customization",
+     "RPG",
+     "Controller",
+     "Family Friendly",
+     "Casual"
+    ]
+   }
+  }
+ },
  "steam-1292940": {
   "hltb": {
    "at": "2026-12-07T18:00:42.535230+00:00",
@@ -149620,7 +149746,7 @@
  },
  "steam-1301720": {
   "hltb": {
-   "at": "2026-10-23T12:26:14.519333+00:00",
+   "at": "2026-12-11T07:52:10.390269+00:00",
    "v": {
     "comp": 5.0,
     "extra": null,
@@ -149631,7 +149757,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-23T12:22:55.705549+00:00",
+   "at": "2026-12-11T07:52:11.782356+00:00",
    "v": {
     "genres": [
      "First-Person Adventure"
@@ -149641,19 +149767,19 @@
     "slug": "escape-room-der-kranke-kollege",
     "title": "Escape Room - Der kranke Kollege",
     "user": null,
-    "userCount": 2,
+    "userCount": 3,
     "year": 2020
    }
   },
   "steam": {
-   "at": "2026-10-23T12:46:10.969186+00:00",
+   "at": "2026-12-11T07:52:14.827516+00:00",
    "forced": 1301720,
    "v": {
     "appid": 1301720,
     "name": "Escape Room - Der kranke Kollege",
-    "neg": 2233,
+    "neg": 2437,
     "owners": "1,000,000 .. 2,000,000",
-    "pos": 9872,
+    "pos": 10168,
     "price": null,
     "publisher": "Bitbeast Games",
     "tags": [
@@ -284017,6 +284143,69 @@
    }
   }
  },
+ "steam-2178560": {
+  "hltb": {
+   "at": "2026-12-11T07:52:09.778993+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 144409,
+    "main": 2.0,
+    "title": "Horde Hunters",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:09.485851+00:00",
+   "v": {
+    "genres": [
+     "Top-Down Shoot-'Em-Up"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "horde-hunters",
+    "title": "Horde Hunters",
+    "user": null,
+    "userCount": 0,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:10.259315+00:00",
+   "forced": 2178560,
+   "v": {
+    "appid": 2178560,
+    "name": "Horde Hunters",
+    "neg": 8,
+    "owners": "0 .. 20,000",
+    "pos": 88,
+    "price": 6.99,
+    "publisher": "Antti Vaihia",
+    "tags": [
+     "Rogue-lite",
+     "Bullet Hell",
+     "Action Roguelike",
+     "Procedural Generation",
+     "Twin Stick Shooter",
+     "Rogue-like",
+     "Top-Down Shooter",
+     "RPG",
+     "Action",
+     "Fantasy",
+     "Top-Down",
+     "Retro",
+     "Survival",
+     "Choices Matter",
+     "Pixel Graphics",
+     "Singleplayer",
+     "2D",
+     "Horror",
+     "Early Access",
+     "Short"
+    ]
+   }
+  }
+ },
  "steam-2178670": {
   "hltb": {
    "at": "2026-12-10T21:46:24.377751+00:00",
@@ -337555,6 +337744,69 @@
    }
   }
  },
+ "steam-258520": {
+  "hltb": {
+   "at": "2026-12-11T07:52:09.124339+00:00",
+   "v": {
+    "comp": 4.3,
+    "extra": 4.2,
+    "id": 21142,
+    "main": 3.8,
+    "title": "The Vanishing of Ethan Carter",
+    "year": 2014
+   }
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:09.124087+00:00",
+   "v": {
+    "genres": [
+     "First-Person Adventure"
+    ],
+    "reviews": 66,
+    "score": 82,
+    "slug": "the-vanishing-of-ethan-carter",
+    "title": "The Vanishing of Ethan Carter",
+    "user": 7.8,
+    "userCount": 939,
+    "year": 2014
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:09.269357+00:00",
+   "forced": 258520,
+   "v": {
+    "appid": 258520,
+    "name": "The Vanishing of Ethan Carter",
+    "neg": 853,
+    "owners": "500,000 .. 1,000,000",
+    "pos": 6018,
+    "price": 19.99,
+    "publisher": "The Astronauts",
+    "tags": [
+     "Mystery",
+     "Atmospheric",
+     "Detective",
+     "Walking Simulator",
+     "Exploration",
+     "First-Person",
+     "Adventure",
+     "Horror",
+     "Story Rich",
+     "Singleplayer",
+     "Supernatural",
+     "Puzzle",
+     "Indie",
+     "Lovecraftian",
+     "Open World",
+     "Great Soundtrack",
+     "Short",
+     "Psychological Horror",
+     "Beautiful",
+     "Point & Click"
+    ]
+   }
+  }
+ },
  "steam-2585270": {
   "hltb": {
    "at": "2026-12-10T21:51:08.813814+00:00",
@@ -356831,33 +357083,33 @@
  },
  "steam-2764750": {
   "hltb": {
-   "at": "2026-10-26T18:13:05.391280+00:00",
+   "at": "2026-12-11T07:52:09.123664+00:00",
    "v": {
-    "comp": 0.3,
+    "comp": null,
     "extra": null,
-    "id": 111551,
-    "main": 0.2,
+    "id": 186381,
+    "main": null,
     "title": "The Other Side",
-    "year": 2022
+    "year": 2025
    }
   },
   "mc": {
-   "at": "2026-10-26T18:12:49.731937+00:00",
+   "at": "2026-12-11T07:52:09.123385+00:00",
    "v": {
     "genres": [
-     "Action"
+     "Adventure"
     ],
     "reviews": null,
     "score": null,
-    "slug": "on-the-other-side",
-    "title": "On the other side",
+    "slug": "the-other-side",
+    "title": "The Other Side",
     "user": null,
     "userCount": 0,
     "year": 2097
    }
   },
   "steam": {
-   "at": "2026-10-26T18:11:45.852260+00:00",
+   "at": "2026-12-11T07:52:09.123912+00:00",
    "forced": 2764750,
    "v": {
     "appid": 2764750,
@@ -524307,6 +524559,41 @@
    }
   }
  },
+ "steam-4676660": {
+  "hltb": {
+   "at": "2026-12-11T07:52:09.122681+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:09.122133+00:00",
+   "v": {
+    "genres": [
+     "Open-World Action"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "return-to-campus-ii-billionaire-heir-goes-to",
+    "title": "Return to Campus II: Billionaire Heir Goes to School",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:09.122830+00:00",
+   "forced": 4676660,
+   "v": {
+    "appid": 4676660,
+    "name": "Return to Campus II: Billionaire Heir Goes to School",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "聂宇星",
+    "tags": []
+   }
+  }
+ },
  "steam-4677280": {
   "hltb": {
    "at": "2026-12-10T22:10:58.299960+00:00",
@@ -525607,6 +525894,48 @@
      "Visual Novel",
      "Anime"
     ]
+   }
+  }
+ },
+ "steam-4738100": {
+  "hltb": {
+   "at": "2026-12-11T07:52:09.871248+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 195392,
+    "main": null,
+    "title": "10 Million Pixels",
+    "year": 2026
+   }
+  },
+  "mc": {
+   "at": "2026-12-11T07:52:10.322721+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "10-million-pixels",
+    "title": "10 Million Pixels",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-12-11T07:52:11.489013+00:00",
+   "forced": 4738100,
+   "v": {
+    "appid": 4738100,
+    "name": "10 Million Pixels",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "BATTLE LAB",
+    "tags": []
    }
   }
  },
@@ -584109,7 +584438,7 @@
  },
  "steam-706990": {
   "hltb": {
-   "at": "2026-10-26T12:07:18.071590+00:00",
+   "at": "2026-12-11T07:52:10.095072+00:00",
    "v": {
     "comp": null,
     "extra": null,
