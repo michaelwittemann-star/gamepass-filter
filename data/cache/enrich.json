@@ -89033,10 +89033,10 @@
  },
  "steam-1004150": {
   "hltb": {
-   "at": "2026-10-29T11:40:42.568649+00:00",
+   "at": "2026-12-18T11:29:44.638418+00:00",
    "v": {
-    "comp": 7.3,
-    "extra": null,
+    "comp": 7.8,
+    "extra": 7.5,
     "id": 68771,
     "main": null,
     "title": "Madorica Real Estate",
@@ -89044,7 +89044,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-29T11:39:38.480088+00:00",
+   "at": "2026-12-18T11:29:45.801738+00:00",
    "v": {
     "genres": [
      "Action"
@@ -89059,14 +89059,14 @@
    }
   },
   "steam": {
-   "at": "2026-10-29T11:39:45.974088+00:00",
+   "at": "2026-12-18T11:29:47.436518+00:00",
    "forced": 1004150,
    "v": {
     "appid": 1004150,
     "name": "Madorica Real Estate",
-    "neg": 6,
+    "neg": 9,
     "owners": "0 .. 20,000",
-    "pos": 102,
+    "pos": 109,
     "price": 16.99,
     "publisher": "GIFT TEN INDUSTRY K.K.",
     "tags": [
@@ -90675,6 +90675,69 @@
      "Singleplayer",
      "Relaxing",
      "Great Soundtrack"
+    ]
+   }
+  }
+ },
+ "steam-1012570": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.966337+00:00",
+   "v": {
+    "comp": null,
+    "extra": 18.9,
+    "id": 30746,
+    "main": 12.8,
+    "title": "Knuckle Sandwich",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:48.285773+00:00",
+   "v": {
+    "genres": [
+     "RPG"
+    ],
+    "reviews": 9,
+    "score": 70,
+    "slug": "knuckle-sandwich",
+    "title": "Knuckle Sandwich",
+    "user": 6.5,
+    "userCount": 4,
+    "year": 2023
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:54.101041+00:00",
+   "forced": 1012570,
+   "v": {
+    "appid": 1012570,
+    "name": "Knuckle Sandwich",
+    "neg": 72,
+    "owners": "20,000 .. 50,000",
+    "pos": 446,
+    "price": 19.99,
+    "publisher": "Dinko, SUPERHOT PRESENTS",
+    "tags": [
+     "Story Rich",
+     "Pixel Graphics",
+     "Minigames",
+     "Turn-Based",
+     "RPG",
+     "Funny",
+     "Indie",
+     "Colorful",
+     "Dark",
+     "Stylized",
+     "Retro",
+     "Singleplayer",
+     "Psychological Horror",
+     "Comedy",
+     "Exploration",
+     "Party-Based RPG",
+     "2D",
+     "Cute",
+     "Fantasy",
+     "Turn-Based Combat"
     ]
    }
   }
@@ -134824,6 +134887,69 @@
    }
   }
  },
+ "steam-1201540": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.889149+00:00",
+   "v": {
+    "comp": 116.2,
+    "extra": 16.7,
+    "id": 118115,
+    "main": 3.4,
+    "title": "Hellcard",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:48.111794+00:00",
+   "v": {
+    "genres": [
+     "Card Battle"
+    ],
+    "reviews": 3,
+    "score": null,
+    "slug": "hellcard",
+    "title": "HELLCARD",
+    "user": 7.6,
+    "userCount": 8,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:52.985843+00:00",
+   "forced": 1201540,
+   "v": {
+    "appid": 1201540,
+    "name": "HELLCARD",
+    "neg": 465,
+    "owners": "200,000 .. 500,000",
+    "pos": 2929,
+    "price": 24.99,
+    "publisher": "Skystone Games",
+    "tags": [
+     "Co-op",
+     "Rogue-like",
+     "Card Battler",
+     "Rogue-lite",
+     "RPG",
+     "Deckbuilding",
+     "Turn-Based Combat",
+     "Strategy",
+     "Dungeon Crawler",
+     "Co-op Campaign",
+     "Online Co-Op",
+     "Difficult",
+     "Turn-Based",
+     "Card Game",
+     "Roguelike Deckbuilder",
+     "Fantasy",
+     "Singleplayer",
+     "Isometric",
+     "Local Co-Op",
+     "Multiplayer"
+    ]
+   }
+  }
+ },
  "steam-1202070": {
   "hltb": {
    "at": "2026-12-16T01:26:21.952803+00:00",
@@ -171925,6 +172051,69 @@
    }
   }
  },
+ "steam-1376960": {
+  "hltb": {
+   "at": "2026-12-18T11:29:43.742892+00:00",
+   "v": {
+    "comp": 0.8,
+    "extra": 0.5,
+    "id": 162013,
+    "main": 0.3,
+    "title": "Dead World",
+    "year": 2024
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:43.742295+00:00",
+   "v": {
+    "genres": [
+     "Third Person Shooter"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "dead-world",
+    "title": "Dead World",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:43.743135+00:00",
+   "forced": 1376960,
+   "v": {
+    "appid": 1376960,
+    "name": "Dead World",
+    "neg": 3,
+    "owners": "0 .. 20,000",
+    "pos": 95,
+    "price": 2.99,
+    "publisher": "Milanesa Studio",
+    "tags": [
+     "Early Access",
+     "Post-apocalyptic",
+     "Action",
+     "Atmospheric",
+     "Adventure",
+     "Shooter",
+     "Exploration",
+     "FPS",
+     "Open World",
+     "First-Person",
+     "Survival",
+     "Singleplayer",
+     "Violent",
+     "Walking Simulator",
+     "Casual",
+     "Simulation",
+     "Assassins",
+     "Multiple Endings",
+     "Investigation",
+     "Funny"
+    ]
+   }
+  }
+ },
  "steam-1377260": {
   "hltb": {
    "at": "2026-12-09T19:22:01.860396+00:00",
@@ -198661,7 +198850,7 @@
  },
  "steam-1515900": {
   "hltb": {
-   "at": "2026-10-26T18:15:16.465308+00:00",
+   "at": "2026-12-18T11:29:44.662737+00:00",
    "v": {
     "comp": 9.9,
     "extra": 7.5,
@@ -198672,7 +198861,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-26T18:14:24.949137+00:00",
+   "at": "2026-12-18T11:29:46.901661+00:00",
    "v": {
     "genres": [
      "Survival"
@@ -198687,14 +198876,14 @@
    }
   },
   "steam": {
-   "at": "2026-10-26T18:13:05.891754+00:00",
+   "at": "2026-12-18T11:29:49.645278+00:00",
    "forced": 1515900,
    "v": {
     "appid": 1515900,
     "name": "Heaven Dust 2",
-    "neg": 71,
-    "owners": "50,000 .. 100,000",
-    "pos": 712,
+    "neg": 74,
+    "owners": "20,000 .. 50,000",
+    "pos": 704,
     "price": 14.99,
     "publisher": "indienova",
     "tags": [
@@ -198703,21 +198892,21 @@
      "Dungeon Crawler",
      "Puzzle",
      "Third-Person Shooter",
-     "Action RPG",
      "Survival Horror",
+     "Action RPG",
      "Multiple Endings",
      "Story Rich",
-     "Adventure",
      "Resource Management",
+     "Adventure",
      "Action",
      "RPG",
      "Action-Adventure",
-     "Shooter",
      "Exploration",
+     "Shooter",
      "3D",
      "Sci-fi",
      "Cartoon",
-     "Drama"
+     "Cartoony"
     ]
    }
   }
@@ -221659,6 +221848,48 @@
    }
   }
  },
+ "steam-1642870": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.419008+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 179965,
+    "main": null,
+    "title": "Andromeda Six",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:43.744412+00:00",
+   "v": {
+    "genres": [
+     "Visual Novel"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "andromeda-six",
+    "title": "Andromeda Six",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:45.257518+00:00",
+   "forced": 1642870,
+   "v": {
+    "appid": 1642870,
+    "name": "Andromeda Six",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 14.99,
+    "publisher": "Wanderlust Games, Hmoon Publishing",
+    "tags": []
+   }
+  }
+ },
  "steam-1643440": {
   "hltb": {
    "at": "2026-12-16T16:07:57.994885+00:00",
@@ -222026,6 +222257,69 @@
      "Casual",
      "Simulation",
      "Exploration"
+    ]
+   }
+  }
+ },
+ "steam-1645820": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.644057+00:00",
+   "v": {
+    "comp": 60.0,
+    "extra": 50.0,
+    "id": 118377,
+    "main": 18.8,
+    "title": "SurrounDead",
+    "year": 2022
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:46.164250+00:00",
+   "v": {
+    "genres": [
+     "Survival"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "surroundead",
+    "title": "SurrounDead",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:48.545769+00:00",
+   "forced": 1645820,
+   "v": {
+    "appid": 1645820,
+    "name": "SurrounDead",
+    "neg": 853,
+    "owners": "500,000 .. 1,000,000",
+    "pos": 7347,
+    "price": 11.99,
+    "publisher": "PlaySurrounDead",
+    "tags": [
+     "Zombies",
+     "Survival",
+     "Open World",
+     "Post-apocalyptic",
+     "RPG",
+     "Singleplayer",
+     "Exploration",
+     "Shooter",
+     "Loot",
+     "Third Person",
+     "Indie",
+     "Early Access",
+     "First-Person",
+     "Adventure",
+     "Action",
+     "Base-Building",
+     "PvE",
+     "Open World Survival Craft",
+     "Third-Person Shooter",
+     "Co-op"
     ]
    }
   }
@@ -312306,7 +312600,7 @@
  },
  "steam-2232200": {
   "hltb": {
-   "at": "2026-10-27T10:44:07.370832+00:00",
+   "at": "2026-12-18T11:29:44.744427+00:00",
    "v": {
     "comp": 5.0,
     "extra": 5.4,
@@ -312317,7 +312611,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-27T10:43:59.697051+00:00",
+   "at": "2026-12-18T11:29:46.987996+00:00",
    "v": {
     "genres": [
      "Visual Novel"
@@ -312332,7 +312626,7 @@
    }
   },
   "steam": {
-   "at": "2026-10-27T10:44:01.029955+00:00",
+   "at": "2026-12-18T11:29:50.769480+00:00",
    "forced": 2232200,
    "v": {
     "appid": 2232200,
@@ -373856,6 +374150,48 @@
    }
   }
  },
+ "steam-2695570": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.423846+00:00",
+   "v": {
+    "comp": 9.3,
+    "extra": 7.1,
+    "id": 169882,
+    "main": 5.8,
+    "title": "Kindergarten 3",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:45.616056+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "kindergarten-3",
+    "title": "Kindergarten 3",
+    "user": 8.4,
+    "userCount": 10,
+    "year": 2025
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:46.330355+00:00",
+   "forced": 2695570,
+   "v": {
+    "appid": 2695570,
+    "name": "Kindergarten 3",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 19.99,
+    "publisher": "SmashGames",
+    "tags": []
+   }
+  }
+ },
  "steam-2696400": {
   "hltb": {
    "at": "2026-12-17T20:41:25.384411+00:00",
@@ -376134,6 +376470,41 @@
      "Sci-fi",
      "Combat"
     ]
+   }
+  }
+ },
+ "steam-2710650": {
+  "hltb": {
+   "at": "2026-12-18T11:29:44.414920+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:43.744150+00:00",
+   "v": {
+    "genres": [
+     "FPS"
+    ],
+    "reviews": 1,
+    "score": null,
+    "slug": "quantum-void",
+    "title": "Quantum Void",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:44.115083+00:00",
+   "forced": 2710650,
+   "v": {
+    "appid": 2710650,
+    "name": "Quantum Void",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 11.99,
+    "publisher": "TacNours",
+    "tags": []
    }
   }
  },
@@ -392185,6 +392556,48 @@
     "pos": 0,
     "price": 12.99,
     "publisher": "Abiding Bridge",
+    "tags": []
+   }
+  }
+ },
+ "steam-2835690": {
+  "hltb": {
+   "at": "2026-12-18T11:29:43.743634+00:00",
+   "v": {
+    "comp": 12.3,
+    "extra": 6.0,
+    "id": 171498,
+    "main": 3.0,
+    "title": "The Demons Told Me to Make This Game",
+    "year": 2025
+   }
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:43.743352+00:00",
+   "v": {
+    "genres": [
+     "Adventure"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "the-demons-told-me-to-make-this-game",
+    "title": "The Demons Told Me to Make This Game",
+    "user": null,
+    "userCount": 0,
+    "year": 2097
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:43.743796+00:00",
+   "forced": 2835690,
+   "v": {
+    "appid": 2835690,
+    "name": "The Demons Told Me to Make This Game",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": 12.99,
+    "publisher": "Haunted Dude",
     "tags": []
    }
   }
@@ -555246,11 +555659,11 @@
  },
  "steam-4532550": {
   "hltb": {
-   "at": "2026-10-26T13:33:32.429092+00:00",
+   "at": "2026-12-18T11:29:44.861093+00:00",
    "v": null
   },
   "mc": {
-   "at": "2026-10-26T13:08:57.939862+00:00",
+   "at": "2026-12-18T11:29:47.243012+00:00",
    "v": {
     "genres": [
      "Defense"
@@ -555265,17 +555678,38 @@
    }
   },
   "steam": {
-   "at": "2026-10-26T13:05:20.750229+00:00",
+   "at": "2026-12-18T11:29:51.873999+00:00",
    "forced": 4532550,
    "v": {
     "appid": 4532550,
     "name": "Keep Her Safe",
-    "neg": 0,
-    "owners": "0 .. 20,000",
-    "pos": 0,
+    "neg": 73,
+    "owners": "50,000 .. 100,000",
+    "pos": 538,
     "price": 9.99,
     "publisher": "Gugu Studio",
-    "tags": []
+    "tags": [
+     "Simulation",
+     "Survival",
+     "Base-Building",
+     "Online Co-Op",
+     "Exploration",
+     "Tower Defense",
+     "Third-Person Shooter",
+     "Looter Shooter",
+     "Zombies",
+     "Multiplayer",
+     "Top-Down Shooter",
+     "Post-apocalyptic",
+     "Resource Management",
+     "Open World",
+     "Management",
+     "Action",
+     "Cute",
+     "Shooter",
+     "Combat",
+     "Futuristic"
+    ]
    }
   }
  },
@@ -566058,7 +566492,7 @@
  },
  "steam-4782480": {
   "hltb": {
-   "at": "2026-12-07T18:14:38.705464+00:00",
+   "at": "2026-12-18T11:29:43.743981+00:00",
    "v": null
   },
   "mc": {
@@ -592674,6 +593108,41 @@
      "Gore",
      "Cyberpunk"
     ]
+   }
+  }
+ },
+ "steam-5563270": {
+  "hltb": {
+   "at": "2026-12-18T11:29:45.108447+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-18T11:29:48.523781+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "fire-up-the-stadium",
+    "title": "Fire Up the Stadium",
+    "user": null,
+    "userCount": 1,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-12-18T11:29:55.221310+00:00",
+   "forced": 5563270,
+   "v": {
+    "appid": 5563270,
+    "name": "Fire Up the Stadium",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "DNN Interactive",
+    "tags": []
    }
   }
  },
