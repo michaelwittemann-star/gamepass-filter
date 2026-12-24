@@ -45875,6 +45875,20 @@
    }
   }
  },
+ "epic-b147a2be906141109b85a94b5a8d54e0": {
+  "hltb": {
+   "at": "2026-12-24T20:56:01.791254+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-24T20:56:01.790533+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-12-24T20:56:01.791613+00:00",
+   "v": null
+  }
+ },
  "epic-b2472cbf4aba450cb3b11381e23636a8": {
   "hltb": {
    "at": "2026-12-22T12:52:42.302331+00:00",
@@ -102506,10 +102520,10 @@
  },
  "steam-1066780": {
   "hltb": {
-   "at": "2026-11-09T14:04:08.833904+00:00",
+   "at": "2026-12-24T20:56:04.625864+00:00",
    "v": {
     "comp": 110.1,
-    "extra": 56.9,
+    "extra": 57.9,
     "id": 73052,
     "main": 44.5,
     "title": "Transport Fever 2",
@@ -102517,7 +102531,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:12.589955+00:00",
+   "at": "2026-12-24T20:56:09.280077+00:00",
    "v": {
     "genres": [
      "Tycoon"
@@ -102527,19 +102541,19 @@
     "slug": "transport-fever-2",
     "title": "Transport Fever 2",
     "user": 7.7,
-    "userCount": 104,
+    "userCount": 110,
     "year": 2019
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:19.980058+00:00",
+   "at": "2026-12-24T20:56:16.620552+00:00",
    "forced": 1066780,
    "v": {
     "appid": 1066780,
     "name": "Transport Fever 2",
-    "neg": 2667,
+    "neg": 2839,
     "owners": "1,000,000 .. 2,000,000",
-    "pos": 24960,
+    "pos": 24780,
     "price": 39.99,
     "publisher": "Good Shepherd Entertainment",
     "tags": [
@@ -102554,15 +102568,15 @@
      "Building",
      "Singleplayer",
      "Realistic",
+     "Resource Management",
      "Moddable",
      "Open World",
-     "Resource Management",
      "Flight",
      "Casual",
      "Indie",
-     "Games Workshop",
      "Naval",
-     "Mod"
+     "Mod",
+     "Procedural Generation"
     ]
    }
   }
@@ -118814,7 +118828,7 @@
  },
  "steam-1131810": {
   "hltb": {
-   "at": "2026-11-09T14:03:17.548456+00:00",
+   "at": "2026-12-24T20:56:04.133829+00:00",
    "v": {
     "comp": 11.1,
     "extra": 4.0,
@@ -118825,7 +118839,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:09.114005+00:00",
+   "at": "2026-12-24T20:56:06.501537+00:00",
    "v": {
     "genres": [
      "First-Person Adventure"
@@ -118840,14 +118854,14 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:12.214317+00:00",
+   "at": "2026-12-24T20:56:09.963023+00:00",
    "forced": 1131810,
    "v": {
     "appid": 1131810,
     "name": "Gordon Streaman",
-    "neg": 18,
+    "neg": 9,
     "owners": "0 .. 20,000",
-    "pos": 127,
+    "pos": 111,
     "price": 12.99,
     "publisher": "Brouillard",
     "tags": [
@@ -118861,9 +118875,7 @@
      "Nonlinear",
      "Minigames",
      "Abstract",
-     "Memes",
-     "Illuminati",
-     "LGBTQ+"
+     "Memes"
     ]
    }
   }
@@ -141355,7 +141367,7 @@
  },
  "steam-1227690": {
   "hltb": {
-   "at": "2026-11-09T14:03:10.574301+00:00",
+   "at": "2026-12-24T20:56:02.910814+00:00",
    "v": {
     "comp": 22.9,
     "extra": 6.2,
@@ -141366,7 +141378,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:05.506043+00:00",
+   "at": "2026-12-24T20:56:01.794158+00:00",
    "v": {
     "genres": [
      "FPS"
@@ -141376,42 +141388,42 @@
     "slug": "severed-steel",
     "title": "Severed Steel",
     "user": 7.3,
-    "userCount": 133,
+    "userCount": 137,
     "year": 2021
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:05.506478+00:00",
+   "at": "2026-12-24T20:56:02.264040+00:00",
    "forced": 1227690,
    "v": {
     "appid": 1227690,
     "name": "Severed Steel",
-    "neg": 315,
+    "neg": 433,
     "owners": "500,000 .. 1,000,000",
-    "pos": 6798,
+    "pos": 8874,
     "price": 24.99,
     "publisher": "Greylock Studio",
     "tags": [
      "FPS",
-     "Bullet Time",
      "Parkour",
+     "Bullet Time",
      "Action",
-     "Shooter",
      "Female Protagonist",
+     "Shooter",
      "First-Person",
      "Destruction",
-     "Stylized",
      "Singleplayer",
+     "Stylized",
      "Cyberpunk",
      "Voxel",
      "3D",
-     "Soundtrack",
-     "Electronic",
      "Indie",
+     "Soundtrack",
      "Violent",
      "Level Editor",
      "Time Attack",
-     "Mature"
+     "Great Soundtrack",
+     "Base-Building"
     ]
    }
   }
@@ -171196,7 +171208,7 @@
  },
  "steam-1369630": {
   "hltb": {
-   "at": "2026-11-09T14:03:14.903253+00:00",
+   "at": "2026-12-24T20:56:03.641390+00:00",
    "v": {
     "comp": 20.9,
     "extra": 18.6,
@@ -171207,7 +171219,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:07.299504+00:00",
+   "at": "2026-12-24T20:56:03.875116+00:00",
    "v": {
     "genres": [
      "Metroidvania"
@@ -171217,40 +171229,40 @@
     "slug": "ender-lilies-quietus-of-the-knights",
     "title": "ENDER LILIES: Quietus of the Knights",
     "user": 8.1,
-    "userCount": 438,
+    "userCount": 461,
     "year": 2021
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:09.076381+00:00",
+   "at": "2026-12-24T20:56:06.628565+00:00",
    "forced": 1369630,
    "v": {
     "appid": 1369630,
     "name": "ENDER LILIES: Quietus of the Knights",
-    "neg": 2378,
+    "neg": 2749,
     "owners": "1,000,000 .. 2,000,000",
-    "pos": 37155,
+    "pos": 41254,
     "price": 24.99,
     "publisher": "Binary Haze Interactive",
     "tags": [
      "Metroidvania",
      "Female Protagonist",
-     "Souls-like",
      "Dark Fantasy",
-     "Singleplayer",
+     "Souls-like",
      "Great Soundtrack",
-     "Atmospheric",
+     "Singleplayer",
      "2D",
+     "Atmospheric",
      "Difficult",
      "Indie",
-     "Multiple Endings",
      "Dark",
+     "Multiple Endings",
      "Post-apocalyptic",
-     "Action RPG",
      "Medieval",
+     "Action RPG",
      "Action",
-     "Hand-drawn",
      "Anime",
+     "Hand-drawn",
      "Dragons",
      "Zombies"
     ]
@@ -188103,7 +188115,7 @@
  },
  "steam-1455450": {
   "hltb": {
-   "at": "2026-11-09T14:04:09.361287+00:00",
+   "at": "2026-12-24T20:56:04.828786+00:00",
    "v": {
     "comp": 4.7,
     "extra": 3.6,
@@ -188114,7 +188126,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:13.039936+00:00",
+   "at": "2026-12-24T20:56:10.281792+00:00",
    "v": {
     "genres": [
      "Adventure"
@@ -188129,14 +188141,14 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:21.248551+00:00",
+   "at": "2026-12-24T20:56:18.871787+00:00",
    "forced": 1455450,
    "v": {
     "appid": 1455450,
     "name": "To Hell With The Ugly",
-    "neg": 13,
+    "neg": 16,
     "owners": "20,000 .. 50,000",
-    "pos": 106,
+    "pos": 119,
     "price": 19.99,
     "publisher": "ARTE France",
     "tags": [
@@ -188154,12 +188166,12 @@
      "Colorful",
      "Stylized",
      "Conspiracy",
-     "Comedy",
      "Dark Humor",
-     "Narration",
+     "Comedy",
      "Funny",
      "Mystery",
-     "Combat"
+     "Combat",
+     "Capitalism"
     ]
    }
   }
@@ -208144,7 +208156,7 @@
  },
  "steam-1562700": {
   "hltb": {
-   "at": "2026-11-09T14:03:10.434923+00:00",
+   "at": "2026-12-24T20:56:01.793341+00:00",
    "v": {
     "comp": 16.1,
     "extra": 11.3,
@@ -233310,7 +233322,7 @@
  },
  "steam-1709700": {
   "hltb": {
-   "at": "2026-11-09T14:04:08.749732+00:00",
+   "at": "2026-12-24T20:56:04.486565+00:00",
    "v": {
     "comp": 2.9,
     "extra": 2.7,
@@ -233321,7 +233333,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:12.504404+00:00",
+   "at": "2026-12-24T20:56:08.156110+00:00",
    "v": {
     "genres": [
      "Action Puzzle"
@@ -233336,14 +233348,14 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:19.141595+00:00",
+   "at": "2026-12-24T20:56:14.403559+00:00",
    "forced": 1709700,
    "v": {
     "appid": 1709700,
     "name": "How to Say Goodbye",
-    "neg": 9,
+    "neg": 13,
     "owners": "0 .. 20,000",
-    "pos": 115,
+    "pos": 133,
     "price": 12.99,
     "publisher": "ARTE France",
     "tags": [
@@ -233355,7 +233367,6 @@
      "Isometric",
      "Relaxing",
      "Text-Based",
-     "Narration",
      "Casual",
      "Colorful",
      "Atmospheric",
@@ -233365,8 +233376,9 @@
      "Supernatural",
      "Singleplayer",
      "Grid-Based Movement",
+     "Wholesome",
      "Puzzle-Platformer",
-     "Wholesome"
+     "Character Customization"
     ]
    }
   }
@@ -260714,7 +260726,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-09T14:03:11.048513+00:00",
+   "at": "2026-12-24T20:56:09.018661+00:00",
    "v": {
     "genres": [
      "Top-Down Shoot-'Em-Up"
@@ -260729,7 +260741,7 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:16.827294+00:00",
+   "at": "2026-12-24T20:56:15.505727+00:00",
    "forced": 1893440,
    "v": {
     "appid": 1893440,
@@ -286351,6 +286363,69 @@
     "price": null,
     "publisher": "Jenny Vi Pham",
     "tags": []
+   }
+  }
+ },
+ "steam-2066950": {
+  "hltb": {
+   "at": "2026-12-24T20:56:03.307736+00:00",
+   "v": {
+    "comp": 2.2,
+    "extra": null,
+    "id": 124794,
+    "main": 1.8,
+    "title": "Quadrata",
+    "year": 2022
+   }
+  },
+  "mc": {
+   "at": "2026-12-24T20:56:03.353370+00:00",
+   "v": {
+    "genres": [
+     "Action"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "quadrata",
+    "title": "Quadrata",
+    "user": 9.3,
+    "userCount": 6,
+    "year": 2022
+   }
+  },
+  "steam": {
+   "at": "2026-12-24T20:56:04.294466+00:00",
+   "forced": 2066950,
+   "v": {
+    "appid": 2066950,
+    "name": "Quadrata",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 42,
+    "price": 3.99,
+    "publisher": "Mindlabor",
+    "tags": [
+     "Puzzle",
+     "Logic",
+     "Minimalist",
+     "Wholesome",
+     "Abstract",
+     "Casual",
+     "Indie",
+     "Level Editor",
+     "2D",
+     "Relaxing",
+     "Singleplayer",
+     "Difficult",
+     "Stylized",
+     "Atmospheric",
+     "Cute",
+     "Colorful",
+     "Grid-Based Movement",
+     "Family Friendly",
+     "Cartoony",
+     "Choices Matter"
+    ]
    }
   }
  },
@@ -313449,7 +313524,7 @@
  },
  "steam-2229820": {
   "hltb": {
-   "at": "2026-11-09T14:03:15.684180+00:00",
+   "at": "2026-12-24T20:56:04.728886+00:00",
    "v": {
     "comp": 38.0,
     "extra": 29.6,
@@ -313460,7 +313535,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:08.374605+00:00",
+   "at": "2026-12-24T20:56:09.302429+00:00",
    "v": {
     "genres": [
      "Tycoon"
@@ -313470,22 +313545,34 @@
     "slug": "theme-hospital",
     "title": "Theme Hospital",
     "user": 8.7,
-    "userCount": 146,
+    "userCount": 148,
     "year": 1997
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:10.140145+00:00",
+   "at": "2026-12-24T20:56:17.632850+00:00",
    "forced": 2229820,
    "v": {
     "appid": 2229820,
-    "name": null,
-    "neg": 0,
+    "name": "Theme Hospital",
+    "neg": 25,
     "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "pos": 251,
+    "price": 4.99,
+    "publisher": "Electronic Arts",
+    "tags": [
+     "Casual",
+     "Simulation",
+     "Building",
+     "Economy",
+     "Funny",
+     "Isometric",
+     "Management",
+     "Medical Sim",
+     "Retro",
+     "Resource Management",
+     "Singleplayer"
+    ]
    }
   }
  },
@@ -374292,6 +374379,69 @@
    }
   }
  },
+ "steam-2683030": {
+  "hltb": {
+   "at": "2026-12-24T20:56:04.992259+00:00",
+   "v": {
+    "comp": null,
+    "extra": null,
+    "id": 109052,
+    "main": 1.1,
+    "title": "Deathwish Enforcers",
+    "year": 2023
+   }
+  },
+  "mc": {
+   "at": "2026-12-24T20:56:12.617437+00:00",
+   "v": {
+    "genres": [
+     "2D Beat-'Em-Up"
+    ],
+    "reviews": 4,
+    "score": 81,
+    "slug": "deathwish-enforcers-special-edition",
+    "title": "Deathwish Enforcers Special Edition",
+    "user": null,
+    "userCount": 3,
+    "year": 2024
+   }
+  },
+  "steam": {
+   "at": "2026-12-24T20:56:23.268822+00:00",
+   "forced": 2683030,
+   "v": {
+    "appid": 2683030,
+    "name": "Deathwish Enforcers Special Edition",
+    "neg": 14,
+    "owners": "0 .. 20,000",
+    "pos": 89,
+    "price": 19.99,
+    "publisher": "Monster Bath Games Inc.",
+    "tags": [
+     "Action",
+     "Arcade",
+     "2D",
+     "Shoot 'Em Up",
+     "Retro",
+     "Co-op",
+     "Side Scroller",
+     "Multiplayer",
+     "Local Multiplayer",
+     "Shooter",
+     "Pixel Graphics",
+     "Local Co-Op",
+     "Funny",
+     "Platformer",
+     "Singleplayer",
+     "Fast-Paced",
+     "Parody ",
+     "Adventure",
+     "Cartoony",
+     "Controller"
+    ]
+   }
+  }
+ },
  "steam-2683150": {
   "hltb": {
    "at": "2026-12-10T21:58:43.757138+00:00",
@@ -420539,7 +420689,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:10.387296+00:00",
+   "at": "2026-12-24T20:56:06.820808+00:00",
    "v": {
     "genres": [
      "Adventure"
@@ -420548,13 +420698,13 @@
     "score": null,
     "slug": "five-hearts-under-one-roof",
     "title": "Five Hearts Under One Roof",
-    "user": 7.6,
-    "userCount": 44,
+    "user": 7.7,
+    "userCount": 50,
     "year": 2024
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:14.595972+00:00",
+   "at": "2026-12-24T20:56:12.096795+00:00",
    "forced": 3021100,
    "v": {
     "appid": 3021100,
@@ -429499,9 +429649,9 @@
  },
  "steam-3088700": {
   "hltb": {
-   "at": "2026-11-09T14:03:11.664183+00:00",
+   "at": "2026-12-24T20:56:03.111005+00:00",
    "v": {
-    "comp": null,
+    "comp": 8.0,
     "extra": null,
     "id": 191558,
     "main": 2.3,
@@ -453560,7 +453710,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-09T14:03:14.292094+00:00",
+   "at": "2026-12-24T20:56:10.815856+00:00",
    "v": {
     "genres": [
      "2D Platformer"
@@ -453570,12 +453720,12 @@
     "slug": "stuck-together",
     "title": "Stuck Together",
     "user": null,
-    "userCount": 0,
+    "userCount": 1,
     "year": 2026
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:23.480518+00:00",
+   "at": "2026-12-24T20:56:20.009047+00:00",
    "forced": 3295360,
    "v": {
     "appid": 3295360,
@@ -469326,9 +469476,9 @@
  },
  "steam-3430340": {
   "hltb": {
-   "at": "2026-11-09T14:03:57.879599+00:00",
+   "at": "2026-12-24T20:56:04.365634+00:00",
    "v": {
-    "comp": 50.0,
+    "comp": 76.6,
     "extra": 17.7,
     "id": 182192,
     "main": 7.1,
@@ -469337,7 +469487,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:11.712705+00:00",
+   "at": "2026-12-24T20:56:07.247885+00:00",
    "v": {
     "genres": [
      "Strategy"
@@ -469346,13 +469496,13 @@
     "score": null,
     "slug": "dice-a-million",
     "title": "Dice A Million",
-    "user": 6.2,
-    "userCount": 6,
+    "user": 6.3,
+    "userCount": 7,
     "year": 2026
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:17.946738+00:00",
+   "at": "2026-12-24T20:56:13.304567+00:00",
    "forced": 3430340,
    "v": {
     "appid": 3430340,
@@ -480240,6 +480390,64 @@
     "price": null,
     "publisher": "Auroch Digital",
     "tags": []
+   }
+  }
+ },
+ "steam-3533830": {
+  "hltb": {
+   "at": "2026-12-24T20:56:03.807269+00:00",
+   "v": {
+    "comp": null,
+    "extra": 30.0,
+    "id": 17831,
+    "main": null,
+    "title": "Brány Skeldalu",
+    "year": 2014
+   }
+  },
+  "mc": {
+   "at": "2026-12-24T20:56:05.841684+00:00",
+   "v": {
+    "genres": [
+     "RPG"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "brany-skeldalu",
+    "title": "Brany Skeldalu",
+    "user": null,
+    "userCount": 3,
+    "year": 2014
+   }
+  },
+  "steam": {
+   "at": "2026-12-24T20:56:08.861058+00:00",
+   "forced": 3533830,
+   "v": {
+    "appid": 3533830,
+    "name": "Brány Skeldalu",
+    "neg": 2,
+    "owners": "0 .. 20,000",
+    "pos": 44,
+    "price": 4.99,
+    "publisher": "Jindřich Skeldal",
+    "tags": [
+     "RPG",
+     "CRPG",
+     "Dungeon Crawler",
+     "Hand-drawn",
+     "1990's",
+     "Lore-Rich",
+     "Fantasy",
+     "Grid-Based Movement",
+     "Old School",
+     "Retro",
+     "Singleplayer",
+     "Turn-Based",
+     "First-Person",
+     "Party-Based RPG",
+     "Difficult"
+    ]
    }
   }
  },
@@ -516193,9 +516401,9 @@
  },
  "steam-3914780": {
   "hltb": {
-   "at": "2026-11-09T14:03:13.780142+00:00",
+   "at": "2026-12-24T20:56:03.455639+00:00",
    "v": {
-    "comp": 200.0,
+    "comp": 206.1,
     "extra": null,
     "id": 183617,
     "main": null,
@@ -516204,7 +516412,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:07.244330+00:00",
+   "at": "2026-12-24T20:56:03.532752+00:00",
    "v": {
     "genres": [
      "Strategy"
@@ -516219,7 +516427,7 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:07.962504+00:00",
+   "at": "2026-12-24T20:56:05.522598+00:00",
    "forced": 3914780,
    "v": {
     "appid": 3914780,
@@ -517791,9 +517999,9 @@
  },
  "steam-3929760": {
   "hltb": {
-   "at": "2026-10-23T16:57:27.366364+00:00",
+   "at": "2026-12-24T20:56:05.135530+00:00",
    "v": {
-    "comp": 4.7,
+    "comp": 4.8,
     "extra": 4.0,
     "id": 178114,
     "main": 3.8,
@@ -517802,7 +518010,7 @@
    }
   },
   "mc": {
-   "at": "2026-10-23T15:59:49.810990+00:00",
+   "at": "2026-12-24T20:56:12.765976+00:00",
    "v": {
     "genres": [
      "Strategy"
@@ -517812,12 +518020,12 @@
     "slug": "incredicer",
     "title": "Incredicer",
     "user": null,
-    "userCount": 2,
+    "userCount": 3,
     "year": 2025
    }
   },
   "steam": {
-   "at": "2026-10-23T15:58:06.091661+00:00",
+   "at": "2026-12-24T20:56:24.409694+00:00",
    "forced": 3929760,
    "v": {
     "appid": 3929760,
@@ -534658,7 +534866,7 @@
  },
  "steam-415200": {
   "hltb": {
-   "at": "2026-11-09T14:03:17.821405+00:00",
+   "at": "2026-12-24T20:56:04.142578+00:00",
    "v": {
     "comp": 308.3,
     "extra": 108.1,
@@ -534669,7 +534877,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:09.388862+00:00",
+   "at": "2026-12-24T20:56:06.562877+00:00",
    "v": {
     "genres": [
      "Tycoon"
@@ -534679,19 +534887,19 @@
     "slug": "motorsport-manager",
     "title": "Motorsport Manager",
     "user": 8,
-    "userCount": 117,
+    "userCount": 123,
     "year": 2016
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:13.488621+00:00",
+   "at": "2026-12-24T20:56:11.087730+00:00",
    "forced": 415200,
    "v": {
     "appid": 415200,
     "name": "Motorsport Manager",
-    "neg": 1132,
+    "neg": 987,
     "owners": "500,000 .. 1,000,000",
-    "pos": 12504,
+    "pos": 10606,
     "price": 19.99,
     "publisher": "Miniclip",
     "tags": [
@@ -534702,11 +534910,12 @@
      "Sports",
      "Automobile Sim",
      "Singleplayer",
-     "Difficult",
      "Multiplayer",
+     "Difficult",
      "Action",
+     "Economy",
      "Great Soundtrack",
-     "Economy"
+     "Moddable"
     ]
    }
   }
@@ -546117,7 +546326,7 @@
  },
  "steam-4301270": {
   "hltb": {
-   "at": "2026-11-09T14:03:12.686447+00:00",
+   "at": "2026-12-24T20:56:03.296530+00:00",
    "v": {
     "comp": 0.7,
     "extra": 0.5,
@@ -546128,7 +546337,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:05.506935+00:00",
+   "at": "2026-12-24T20:56:02.900968+00:00",
    "v": {
     "genres": [
      "Hidden Object"
@@ -546143,16 +546352,16 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:05.718853+00:00",
+   "at": "2026-12-24T20:56:03.303251+00:00",
    "forced": 4301270,
    "v": {
     "appid": 4301270,
-    "name": "",
+    "name": "FIND ALL: Valentine's Day ���",
     "neg": 0,
     "owners": "0 .. 20,000",
     "pos": 0,
-    "price": null,
-    "publisher": "",
+    "price": 0.99,
+    "publisher": "Very Very LITTLE Studio",
     "tags": []
    }
   }
@@ -576982,7 +577191,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-09T14:03:08.672410+00:00",
+   "at": "2026-12-24T20:56:05.473909+00:00",
    "v": {
     "genres": [
      "Action"
@@ -576992,22 +577201,43 @@
     "slug": "otherside-tapes-favela",
     "title": "Otherside Tapes: Favela",
     "user": null,
-    "userCount": 1,
+    "userCount": 2,
     "year": 2026
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:11.089234+00:00",
+   "at": "2026-12-24T20:56:07.750519+00:00",
    "forced": 4977840,
    "v": {
     "appid": 4977840,
-    "name": null,
-    "neg": 0,
+    "name": "Otherside Tapes: Favela",
+    "neg": 6,
     "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "pos": 100,
+    "price": 8.99,
+    "publisher": "Pulsatrix Studios",
+    "tags": [
+     "Horror",
+     "Indie",
+     "Psychological Horror",
+     "First-Person",
+     "Atmospheric",
+     "Exploration",
+     "Action",
+     "Singleplayer",
+     "Dark",
+     "Walking Simulator",
+     "Mystery",
+     "Story Rich",
+     "Thriller",
+     "Realistic",
+     "Cinematic",
+     "Gore",
+     "Violent",
+     "Supernatural",
+     "Immersive",
+     "Puzzle"
+    ]
    }
   }
  },
@@ -584965,7 +585195,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-09T14:03:13.865850+00:00",
+   "at": "2026-12-24T20:56:11.596561+00:00",
    "v": {
     "genres": [
      "Simulation"
@@ -584980,7 +585210,7 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:22.528063+00:00",
+   "at": "2026-12-24T20:56:21.070282+00:00",
    "forced": 5166890,
    "v": {
     "appid": 5166890,
@@ -590766,7 +590996,7 @@
    "v": null
   },
   "mc": {
-   "at": "2026-11-09T14:03:15.547749+00:00",
+   "at": "2026-12-24T20:56:12.273498+00:00",
    "v": {
     "genres": [
      "Defense"
@@ -590781,17 +591011,38 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:26.848616+00:00",
+   "at": "2026-12-24T20:56:22.073000+00:00",
    "forced": 5324770,
    "v": {
     "appid": 5324770,
-    "name": null,
-    "neg": 0,
+    "name": "Mortal Path: Mighty Senior Brother",
+    "neg": 20,
     "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "pos": 115,
+    "price": 3.99,
+    "publisher": "Happy Games",
+    "tags": [
+     "Casual",
+     "Tower Defense",
+     "Xianxia",
+     "Bullet Hell",
+     "Rogue-lite",
+     "2D",
+     "Strategy",
+     "Inventory Management",
+     "Singleplayer",
+     "Wuxia",
+     "Superhero",
+     "Samurai",
+     "Relaxing",
+     "Funny",
+     "Survival",
+     "Indie",
+     "Side Scroller",
+     "Martial Arts",
+     "Swordplay",
+     "Magic"
+    ]
    }
   }
  },
@@ -592345,7 +592596,7 @@
  },
  "steam-5404010": {
   "hltb": {
-   "at": "2026-11-09T14:03:12.758563+00:00",
+   "at": "2026-12-24T20:56:02.769743+00:00",
    "v": {
     "comp": null,
     "extra": null,
@@ -592356,7 +592607,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-09T14:03:05.507272+00:00",
+   "at": "2026-12-24T20:56:01.793568+00:00",
    "v": {
     "genres": [
      "Action RPG"
@@ -592371,17 +592622,38 @@
    }
   },
   "steam": {
-   "at": "2026-11-09T14:03:06.664488+00:00",
+   "at": "2026-12-24T20:56:02.188183+00:00",
    "forced": 5404010,
    "v": {
     "appid": 5404010,
-    "name": null,
-    "neg": 0,
-    "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "name": "Cinderwake",
+    "neg": 7,
+    "owners": "20,000 .. 50,000",
+    "pos": 324,
+    "price": 9.99,
+    "publisher": "Enervo Games",
+    "tags": [
+     "Action RPG",
+     "Hack and Slash",
+     "Dungeon Crawler",
+     "Loot",
+     "Dark Fantasy",
+     "Isometric",
+     "Online Co-Op",
+     "Procedural Generation",
+     "Class-Based",
+     "Character Customization",
+     "RPG",
+     "Action",
+     "Early Access",
+     "Gothic",
+     "Atmospheric",
+     "Replay Value",
+     "3D",
+     "Stylized",
+     "Top-Down",
+     "Fantasy"
+    ]
    }
   }
  },
@@ -599606,6 +599878,41 @@
      "Controller",
      "Nudity"
     ]
+   }
+  }
+ },
+ "steam-5641690": {
+  "hltb": {
+   "at": "2026-12-24T20:56:01.792482+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-24T20:56:01.792237+00:00",
+   "v": {
+    "genres": [
+     "Simulation"
+    ],
+    "reviews": null,
+    "score": null,
+    "slug": "todo-crew",
+    "title": "Todo Crew",
+    "user": null,
+    "userCount": 0,
+    "year": 2026
+   }
+  },
+  "steam": {
+   "at": "2026-12-24T20:56:01.792933+00:00",
+   "forced": 5641690,
+   "v": {
+    "appid": 5641690,
+    "name": "Todo Crew",
+    "neg": 0,
+    "owners": "0 .. 20,000",
+    "pos": 0,
+    "price": null,
+    "publisher": "Fawni",
+    "tags": []
    }
   }
  },
@@ -655497,7 +655804,7 @@
  },
  "steam-829660": {
   "hltb": {
-   "at": "2026-11-09T14:03:16.120129+00:00",
+   "at": "2026-12-24T20:56:04.008359+00:00",
    "v": {
     "comp": 25.0,
     "extra": 5.2,
