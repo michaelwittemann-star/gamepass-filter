@@ -2572,42 +2572,63 @@
  },
  "9MZZWGTF7V65": {
   "hltb": {
-   "at": "2026-11-10T13:36:44.271458+00:00",
+   "at": "2026-12-26T11:44:00.557922+00:00",
    "v": {
-    "comp": null,
-    "extra": null,
+    "comp": 50.8,
+    "extra": 35.9,
     "id": 176686,
-    "main": null,
+    "main": 14.8,
     "title": "Warhammer Survivors",
     "year": 2026
    }
   },
   "mc": {
-   "at": "2026-11-10T13:36:44.270785+00:00",
+   "at": "2026-12-26T11:44:00.557262+00:00",
    "v": {
     "genres": [
      "Top-Down Shoot-'Em-Up"
     ],
-    "reviews": 9,
+    "reviews": 20,
     "score": 79,
     "slug": "warhammer-survivors",
     "title": "Warhammer Survivors",
-    "user": null,
-    "userCount": 0,
+    "user": 6.9,
+    "userCount": 28,
     "year": 2026
    }
   },
   "steam": {
-   "at": "2026-11-10T13:36:44.271766+00:00",
+   "at": "2026-12-26T11:44:00.558261+00:00",
    "v": {
     "appid": 3669620,
     "name": "Warhammer Survivors",
-    "neg": 0,
-    "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "neg": 1441,
+    "owners": "200,000 .. 500,000",
+    "pos": 5679,
+    "price": 7.99,
+    "publisher": "Auroch Digital",
+    "tags": [
+     "Bullet Heaven",
+     "Action",
+     "Rogue-like",
+     "Action Roguelike",
+     "Bullet Hell",
+     "Rogue-lite",
+     "2D",
+     "Indie",
+     "Pixel Graphics",
+     "Casual",
+     "Top-Down",
+     "RPG",
+     "Dark Fantasy",
+     "1980s",
+     "Controller",
+     "Score Attack",
+     "Singleplayer",
+     "Arcade",
+     "Violent",
+     "Retro"
+    ]
    }
   }
  },
@@ -17400,42 +17421,60 @@
  },
  "9NRBW3FJSJWT": {
   "hltb": {
-   "at": "2026-11-10T13:36:44.272802+00:00",
+   "at": "2026-12-26T11:44:00.558980+00:00",
    "v": {
-    "comp": null,
-    "extra": null,
+    "comp": 24.4,
+    "extra": 16.7,
     "id": 157358,
-    "main": null,
+    "main": 9.5,
     "title": "TANUKI: Pon's Summer",
     "year": 2026
    }
   },
   "mc": {
-   "at": "2026-11-10T13:36:44.272412+00:00",
+   "at": "2026-12-26T11:44:00.558516+00:00",
    "v": {
     "genres": [
      "Open-World Action"
     ],
-    "reviews": 4,
-    "score": 80,
+    "reviews": 7,
+    "score": 77,
     "slug": "tanuki-pons-summer",
     "title": "TANUKI: Pon's Summer",
-    "user": null,
-    "userCount": 0,
+    "user": 6.9,
+    "userCount": 17,
     "year": 2026
    }
   },
   "steam": {
-   "at": "2026-11-10T13:36:44.273113+00:00",
+   "at": "2026-12-26T11:44:00.559360+00:00",
    "v": {
     "appid": 3218570,
     "name": "TANUKI: Pon's Summer",
-    "neg": 0,
+    "neg": 17,
     "owners": "0 .. 20,000",
-    "pos": 0,
-    "price": null,
-    "publisher": "",
-    "tags": []
+    "pos": 243,
+    "price": 19.99,
+    "publisher": "CRITICAL REFLEX",
+    "tags": [
+     "Life Sim",
+     "Open World",
+     "Cute",
+     "Casual",
+     "Fishing",
+     "Simulation",
+     "BMX",
+     "Building",
+     "3D",
+     "Relaxing",
+     "Baseball",
+     "Story Rich",
+     "Indie",
+     "Cartoony",
+     "Singleplayer",
+     "Comedy",
+     "Anime"
+    ]
    }
   }
  },
@@ -39813,9 +39852,9 @@
  },
  "BXVCFBJBNS17": {
   "hltb": {
-   "at": "2026-11-10T13:36:44.273611+00:00",
+   "at": "2026-12-26T11:44:00.560090+00:00",
    "v": {
-    "comp": 295.9,
+    "comp": 292.4,
     "extra": 104.2,
     "id": 9850,
     "main": 43.4,
@@ -39824,7 +39863,7 @@
    }
   },
   "mc": {
-   "at": "2026-11-10T13:36:44.273421+00:00",
+   "at": "2026-12-26T11:44:00.559695+00:00",
    "v": {
     "genres": [
      "Western RPG"
@@ -39834,18 +39873,18 @@
     "slug": "the-elder-scrolls-iii-morrowind",
     "title": "The Elder Scrolls III: Morrowind",
     "user": 8.5,
-    "userCount": 368,
+    "userCount": 398,
     "year": 2002
    }
   },
   "steam": {
-   "at": "2026-11-10T13:36:44.977887+00:00",
+   "at": "2026-12-26T11:44:01.049896+00:00",
    "v": {
     "appid": 22320,
     "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
-    "neg": 1212,
+    "neg": 1123,
     "owners": "1,000,000 .. 2,000,000",
-    "pos": 25172,
+    "pos": 21541,
     "price": 14.99,
     "publisher": "Bethesda Softworks",
     "tags": [
@@ -39858,7 +39897,6 @@
      "Singleplayer",
      "First-Person",
      "Adventure",
-     "Cult Classic",
      "Atmospheric",
      "Magic",
      "Exploration",
@@ -39868,7 +39906,8 @@
      "Action RPG",
      "Medieval",
      "Action",
-     "Third Person"
+     "Third Person",
+     "Lore-Rich"
     ]
    }
   }
@@ -45811,6 +45850,20 @@
     "publisher": "Goblinz Publishing, WR game",
     "tags": []
    }
+  }
+ },
+ "epic-a8e2ea044b3940f5ac72d4a6b287f3b4": {
+  "hltb": {
+   "at": "2026-12-26T11:44:01.435751+00:00",
+   "v": null
+  },
+  "mc": {
+   "at": "2026-12-26T11:44:00.560672+00:00",
+   "v": null
+  },
+  "steam": {
+   "at": "2026-12-26T11:44:01.942136+00:00",
+   "v": null
   }
  },
  "epic-a9748abde1c94b66aae5250bb9fc5503": {
