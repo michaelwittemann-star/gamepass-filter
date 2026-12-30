@@ -256,7 +256,7 @@
   ]
  },
  "1002290": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1002290/library_600x900.jpg?t=1572317821",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1002290/header.jpg?t=1572317821",
   "tags": [
@@ -2343,7 +2343,7 @@
   ]
  },
  "1031460": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1031460/library_600x900.jpg?t=1773948578",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1031460/header.jpg?t=1773948578",
   "tags": [
@@ -3558,7 +3558,7 @@
   ]
  },
  "1044220": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1044220/library_600x900.jpg?t=1593104070",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1044220/header.jpg?t=1593104070",
   "tags": [
@@ -24875,7 +24875,7 @@
   ]
  },
  "1253920": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1253920/library_600x900.jpg?t=1710829748",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1253920/header.jpg?t=1710829748",
   "tags": [
@@ -24888,9 +24888,9 @@
    "Adventure",
    "RPG",
    "Difficult",
+   "Roguelike",
    "Singleplayer",
    "2D",
-   "Roguelike",
    "Side Scroller",
    "Procedural Generation",
    "Cartoony",
@@ -24898,7 +24898,7 @@
    "Action Roguelike",
    "Great Soundtrack",
    "Replay Value",
-   "LGBTQ+"
+   "Pixel Graphics"
   ]
  },
  "1254130": {
@@ -36030,7 +36030,7 @@
   ]
  },
  "1375870": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375870/library_600x900.jpg?t=1783000746",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1375870/header.jpg?t=1783000746",
   "tags": [
@@ -51371,9 +51371,9 @@
   ]
  },
  "1556790": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556790/3cb1cb9c86442c4df7347bf13e30355ffdb68a36/library_capsule.jpg?t=1794479227",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556790/0ca889d5e7b42b03f79eeb61f4b5f5e82ddbf6df/header.jpg?t=1794479227",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556790/3cb1cb9c86442c4df7347bf13e30355ffdb68a36/library_capsule.jpg?t=1797523753",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556790/0ca889d5e7b42b03f79eeb61f4b5f5e82ddbf6df/header.jpg?t=1797523753",
   "tags": [
    "Atmospheric",
    "Simulation",
@@ -51388,8 +51388,8 @@
    "War",
    "World War I",
    "FPS",
-   "First-Person",
    "Historical",
+   "First-Person",
    "Singleplayer",
    "Multiplayer",
    "Shooter",
@@ -54917,7 +54917,7 @@
   ]
  },
  "1590700": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590700/library_600x900.jpg?t=1776865442",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590700/header.jpg?t=1776865442",
   "tags": [
@@ -76050,7 +76050,7 @@
   ]
  },
  "1870700": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870700/cd86a7c235766a85651830a4443a4c0b26bbcc07/library_600x900.jpg?t=1790002940",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1870700/header.jpg?t=1790002940",
   "tags": [
@@ -85480,6 +85480,33 @@
    "Inventory Management"
   ]
  },
+ "1997040": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/library_600x900.jpg?t=1782145280",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997040/47bfae67977f349b56d1cfdceba9e6f9f9f4951e/header.jpg?t=1782145280",
+  "tags": [
+   "Deckbuilding",
+   "Card Battler",
+   "Trading Card Game",
+   "Card Game",
+   "Turn-Based Tactics",
+   "Superhero",
+   "PvP",
+   "Turn-Based",
+   "Turn-Based Strategy",
+   "Board Game",
+   "Strategy",
+   "Comic Book",
+   "Anime",
+   "2D",
+   "Casual",
+   "Controller",
+   "Tactical",
+   "Multiplayer",
+   "Stylized",
+   "Cartoon"
+  ]
+ },
  "1997080": {
   "at": "2026-12-27T12:14:23.781624+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997080/library_600x900.jpg?t=1670244256",
@@ -86664,6 +86691,33 @@
    "Offroad"
   ]
  },
+ "2012840": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012840/library_600x900.jpg?t=1747634461",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2012840/header.jpg?t=1747634461",
+  "tags": [
+   "Action",
+   "Puzzle",
+   "First-Person",
+   "Singleplayer",
+   "Beautiful",
+   "Sci-fi",
+   "Story Rich",
+   "Realistic",
+   "Mod",
+   "Free to Play",
+   "Atmospheric",
+   "Female Protagonist",
+   "Puzzle Platformer",
+   "Psychological Horror",
+   "Physics",
+   "Remake",
+   "Funny",
+   "Platformer",
+   "FPS",
+   "3D Platformer"
+  ]
+ },
  "2013120": {
   "at": "2026-12-17T20:56:14.839488+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013120/library_600x900.jpg?t=1772129417",
@@ -86876,6 +86930,33 @@
    "RPG",
    "Crafting",
    "Management"
+  ]
+ },
+ "2016590": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/library_600x900.jpg?t=1791275491",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/header.jpg?t=1791275491",
+  "tags": [
+   "Dungeon Crawler",
+   "Multiplayer",
+   "Loot",
+   "Medieval",
+   "Extraction Shooter",
+   "PvP",
+   "RPG",
+   "Online Co-Op",
+   "PvE",
+   "Battle Royale",
+   "First-Person",
+   "Fantasy",
+   "Survival",
+   "Class-Based",
+   "Magic",
+   "Swordplay",
+   "Exploration",
+   "Dark",
+   "Team-Based",
+   "Free to Play"
   ]
  },
  "2017080": {
@@ -88219,6 +88300,27 @@
    "Great Soundtrack",
    "Education",
    "Co-op"
+  ]
+ },
+ "203830": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203830/library_600x900.jpg?t=1793895907",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203830/header.jpg?t=1793895907",
+  "tags": [
+   "Adventure",
+   "Point & Click",
+   "Singleplayer",
+   "Fantasy",
+   "Puzzle",
+   "Story Rich",
+   "Indie",
+   "Great Soundtrack",
+   "2D",
+   "Hand-drawn",
+   "Escape Room",
+   "Medieval",
+   "Retro",
+   "Atmospheric"
   ]
  },
  "203990": {
@@ -100843,7 +100945,7 @@
   ]
  },
  "2203040": {
-  "at": "2026-11-10T13:39:01.874608+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203040/library_600x900.jpg?t=1729483872",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2203040/header.jpg?t=1729483872",
   "tags": [
@@ -116273,7 +116375,7 @@
   ]
  },
  "241600": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241600/library_600x900.jpg?t=1743078622",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241600/header.jpg?t=1743078622",
   "tags": [
@@ -119201,7 +119303,7 @@
   ]
  },
  "244870": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244870/library_600x900.jpg?t=1568997299",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244870/header.jpg?t=1568997299",
   "tags": [
@@ -125750,7 +125852,7 @@
   ]
  },
  "2544570": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2544570/67c4bf7a87baf657633ee7099ef6e64e370bb29e/library_600x900.jpg?t=1783660536",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2544570/header.jpg?t=1783660536",
   "tags": [
@@ -126924,6 +127026,30 @@
    "Alternate History",
    "Artificial Intelligence",
    "Atmospheric"
+  ]
+ },
+ "2566840": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566840/library_600x900.jpg?t=1792452647",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2566840/header.jpg?t=1792452647",
+  "tags": [
+   "Action",
+   "Casual",
+   "Shooter",
+   "Hero Shooter",
+   "Shoot 'Em Up",
+   "Retro",
+   "3D",
+   "Singleplayer",
+   "First-Person",
+   "Pixel Graphics",
+   "Western",
+   "Free to Play",
+   "Indie",
+   "Gore",
+   "Violent",
+   "Combat",
+   "Boomer Shooter"
   ]
  },
  "2566880": {
@@ -147730,7 +147856,7 @@
   ]
  },
  "2894980": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894980/library_600x900.jpg?t=1758543064",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2894980/header.jpg?t=1758543064",
   "tags": [
@@ -147859,7 +147985,7 @@
   ]
  },
  "2897240": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897240/5cfca573c295943edd1e853d1bf03fb388022cea/library_600x900.jpg?t=1762721602",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897240/f366c87005f7d7269d6ef950d34bf67aeba990b9/header.jpg?t=1762721602",
   "tags": [
@@ -149418,9 +149544,9 @@
   ]
  },
  "2920220": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920220/21eed962c7d8fe3dd7e25d7da6e3981c4b9cc912/library_capsule.jpg?t=1794507461",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920220/4b19bf2cbb1c1ef26cc0e898fc6e727776845b73/header.jpg?t=1794507461",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920220/21eed962c7d8fe3dd7e25d7da6e3981c4b9cc912/library_capsule.jpg?t=1797286364",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920220/4b19bf2cbb1c1ef26cc0e898fc6e727776845b73/header.jpg?t=1797286364",
   "tags": [
    "Horror",
    "Dinosaurs",
@@ -153578,7 +153704,7 @@
   ]
  },
  "298400": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298400/library_600x900.jpg?t=1685122143",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298400/header.jpg?t=1685122143",
   "tags": [
@@ -179771,7 +179897,7 @@
   ]
  },
  "3416270": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416270/ad36a73e19c6edaa9e0bd9fc835b486e9fe22b9f/library_600x900.jpg?t=1781144524",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3416270/header.jpg?t=1781144524",
   "tags": [
@@ -180401,6 +180527,33 @@
    "Casual",
    "Puzzle",
    "Singleplayer"
+  ]
+ },
+ "3427870": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427870/06bc6723b8340479544d6f7127a75ece128da362/library_600x900.jpg?t=1779726859",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3427870/470337ea28dafb738b63f6d9a1393b3d7cbd35cf/header.jpg?t=1779726859",
+  "tags": [
+   "Satire",
+   "Visual Novel",
+   "Parody ",
+   "Anime",
+   "Funny",
+   "2D",
+   "Romance",
+   "Story Rich",
+   "Linear",
+   "Cute",
+   "Modern",
+   "Casual",
+   "Stylized",
+   "Dating Sim",
+   "Interactive Fiction",
+   "Choose Your Own Adventure",
+   "Cartoony",
+   "Colorful",
+   "Atmospheric",
+   "Comedy"
   ]
  },
  "3428620": {
@@ -187935,7 +188088,7 @@
   ]
  },
  "35700": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35700/library_600x900.jpg?t=1793622545",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35700/header.jpg?t=1793622545",
   "tags": [
@@ -188065,7 +188218,7 @@
   ]
  },
  "35720": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35720/library_600x900.jpg?t=1793622626",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35720/header.jpg?t=1793622626",
   "tags": [
@@ -188896,9 +189049,9 @@
   ]
  },
  "3585460": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585460/8ae940e6edaa84b5079945c07c29637f46270310/library_capsule.jpg?t=1792745835",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585460/4510f643344c19980b53461c20df2dc005ebd780/header.jpg?t=1792745835",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585460/8ae940e6edaa84b5079945c07c29637f46270310/library_capsule.jpg?t=1797523875",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585460/dc397c7d2cad20dd78d7e3060cff0e54c294e3d0/header_alt_assets_1.jpg?t=1797523875",
   "tags": [
    "Action Roguelike",
    "FPS",
@@ -192837,21 +192990,21 @@
   ]
  },
  "3654560": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/4239904dc76eae613171cd3dec950b9e0abfbd5f/library_600x900.jpg?t=1763401327",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg?t=1763401327",
   "tags": [
    "Tower Defense",
-   "Local Multiplayer",
    "Zombies",
+   "Local Multiplayer",
    "Local Co-Op",
    "Retro",
    "Casual",
    "Remake",
    "Singleplayer",
    "Comedy",
-   "Strategy",
    "Cartoony",
+   "Strategy",
    "Minigames",
    "Artificial Intelligence",
    "Cartoon",
@@ -204089,7 +204242,7 @@
   ]
  },
  "3889480": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889480/6fc96f134cdbb5cb0016d77957dfdf4d21b9318b/library_capsule.jpg?t=1784487123",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889480/bb15fb9c282c2ed4316c3abd69b5dd374df05267/header.jpg?t=1784487123",
   "tags": [
@@ -207518,6 +207671,33 @@
    "Singleplayer"
   ]
  },
+ "3957810": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957810/7b4a4d02d36f3d95d984e9c9352287766c1c732e/library_capsule.jpg?t=1785572484",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957810/128b0f7306f845cd31cea5741d4525285c2f6cec/header.jpg?t=1785572484",
+  "tags": [
+   "Action-Adventure",
+   "2D",
+   "Top-Down",
+   "Controller",
+   "Multiple Endings",
+   "Story Rich",
+   "Action",
+   "Pixel Graphics",
+   "Dark Fantasy",
+   "Medieval",
+   "Atmospheric",
+   "Emotional",
+   "Adventure",
+   "Cinematic",
+   "Retro",
+   "Singleplayer",
+   "Narrative",
+   "Supernatural",
+   "Indie",
+   "Visual Novel"
+  ]
+ },
  "3957890": {
   "at": "2026-12-27T12:14:23.781624+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3957890/0993d23becbbc4ffa47c33570fc4798aff288a0d/library_capsule.jpg?t=1789662845",
@@ -209634,7 +209814,7 @@
   ]
  },
  "400790": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400790/library_600x900.jpg?t=1782221192",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400790/header.jpg?t=1782221192",
   "tags": [
@@ -209642,8 +209822,8 @@
    "Indie",
    "Psychological Horror",
    "Shooter",
-   "Gore",
-   "Sexual Content"
+   "Sexual Content",
+   "Gore"
   ]
  },
  "4008340": {
@@ -211642,7 +211822,7 @@
   ]
  },
  "4058290": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058290/61698d6bb687ca8b37e89e2165f9520f505bd4f6/library_capsule.jpg?t=1794307458",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058290/2f4eb7ffebda1710a8cf67066be524c30244977e/header.jpg?t=1794307458",
   "tags": [
@@ -212804,7 +212984,7 @@
   ]
  },
  "40960": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40960/library_600x900.jpg?t=1770838857",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40960/header.jpg?t=1770838857",
   "tags": [
@@ -213059,7 +213239,7 @@
   ]
  },
  "40980": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40980/library_600x900.jpg?t=1758725817",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40980/header.jpg?t=1758725817",
   "tags": [
@@ -213072,8 +213252,8 @@
    "Economy",
    "Medieval",
    "War",
-   "Military",
    "Base Building",
+   "Military",
    "Strategy",
    "Real-Time",
    "RTS",
@@ -213081,8 +213261,8 @@
    "Historical",
    "Open World",
    "Simulation",
-   "Resource Management",
-   "Fantasy"
+   "Fantasy",
+   "Resource Management"
   ]
  },
  "4098230": {
@@ -215693,7 +215873,7 @@
   ]
  },
  "4160290": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160290/556b28e765db6928c006ce957381fcff65b67491/library_capsule.jpg?t=1771852999",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160290/82bc026b3601a1f8a87af233e7ba87a1788a60ef/header.jpg?t=1771852999",
   "tags": [
@@ -216013,7 +216193,7 @@
   ]
  },
  "416600": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/416600/library_600x900.jpg?t=1689347261",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/416600/header.jpg?t=1689347261",
   "tags": [
@@ -219486,7 +219666,7 @@
   ]
  },
  "4257900": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257900/b10e195b9ddae84a9ff2850188231c6ee5208c90/library_capsule.jpg?t=1782272479",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4257900/a45593a2feb13a9fc6eb073a6f282eb84ceaae9f/header.jpg?t=1782272479",
   "tags": [
@@ -224389,7 +224569,7 @@
   ]
  },
  "4396620": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4396620/90cccad890b8e528215185229e994f8f9c3742c7/library_capsule.jpg?t=1795724080",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4396620/580c1f7ebcc4dfe3564c54722ba14e6f709122cc/header.jpg?t=1795724080",
   "tags": [
@@ -227385,6 +227565,25 @@
    "Great Soundtrack"
   ]
  },
+ "4509630": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509630/57c462d1f5263739d7bddb0cdef2b1486c42851d/library_capsule.jpg?t=1786984367",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4509630/9a3c02a178b6d598f900fb24d11ccf9c813a1a76/header.jpg?t=1786984367",
+  "tags": [
+   "Action",
+   "Incremental",
+   "Casual",
+   "Arcade",
+   "Adventure",
+   "2D",
+   "Pixel Graphics",
+   "Colorful",
+   "Economy",
+   "Resource Management",
+   "Singleplayer",
+   "Indie"
+  ]
+ },
  "451020": {
   "at": "2026-12-26T11:44:03.823512+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/451020/library_600x900.jpg?t=1751623470",
@@ -227958,30 +228157,30 @@
   ]
  },
  "4526450": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526450/270de49004dbd450debe53af8d034e49347aef08/library_capsule.jpg?t=1795604911",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526450/b4d171bb8b996bde40897a159b41ba01050aa4fb/header.jpg?t=1795604911",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526450/270de49004dbd450debe53af8d034e49347aef08/library_capsule.jpg?t=1796156378",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526450/b4d171bb8b996bde40897a159b41ba01050aa4fb/header.jpg?t=1796156378",
   "tags": [
    "Incremental",
    "Idler",
    "Auto Battler",
    "RTS",
-   "Real Time Tactics",
    "Automation",
    "Strategy",
    "Resource Management",
    "PvE",
    "Hand-drawn",
-   "Top-Down",
+   "Simulation",
    "2D",
-   "Wargame",
    "Casual",
+   "Top-Down",
    "Roguelite",
    "Singleplayer",
    "Stylized",
-   "Tactical",
    "Indie",
-   "Sci-fi"
+   "Sci-fi",
+   "Tactical",
+   "Wargame"
   ]
  },
  "4527930": {
@@ -230855,7 +231054,7 @@
   ]
  },
  "4633140": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633140/4dca70b9ba115150407d80120c81952fe80f9883/library_capsule.jpg?t=1787239921",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633140/f4ee7e724a90a05608e8989d02bbfaca5dbac77d/header.jpg?t=1787239921",
   "tags": [
@@ -230865,9 +231064,9 @@
    "2D",
    "Cartoony",
    "Colorful",
+   "Free to Play",
    "Cute",
    "Hand-drawn",
-   "Free to Play",
    "Stylized",
    "Psychedelic",
    "Comedy",
@@ -233533,22 +233732,22 @@
   ]
  },
  "4773720": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/951ad039f802833feb2f2adb0725e7c545ac5304/library_capsule.jpg?t=1795897350",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1795897350",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/951ad039f802833feb2f2adb0725e7c545ac5304/library_capsule.jpg?t=1797672953",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1797672953",
   "tags": [
    "Comedy",
-   "Adventure",
    "Short",
+   "Adventure",
    "Grid-Based Movement",
    "Simulation",
    "Interactive Fiction",
    "Experimental",
    "Dialogue Heavy",
-   "Choices Matter",
    "First-Person",
-   "Dynamic Narration",
+   "Choices Matter",
    "Thriller",
+   "Dynamic Narration",
    "Indie",
    "Narrative",
    "Life Sim",
@@ -234101,7 +234300,7 @@
   ]
  },
  "4813190": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813190/ce2a83efb1bcb3137a7121875c96e656e4454d86/library_capsule.jpg?t=1791143474",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813190/6eaeb83e707c36e2f3c8c90e5b6c04cd00100221/header.jpg?t=1791143474",
   "tags": [
@@ -241129,24 +241328,24 @@
   ]
  },
  "5165390": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
-  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/1f6a5fc5b1b14d227db4301de8bb64dfab77b4f4/library_capsule.jpg?t=1795803273",
-  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/791314f1b6f027b35f649b453ce93cf249e93bd5/header.jpg?t=1795803273",
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/1f6a5fc5b1b14d227db4301de8bb64dfab77b4f4/library_capsule.jpg?t=1796150865",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/791314f1b6f027b35f649b453ce93cf249e93bd5/header.jpg?t=1796150865",
   "tags": [
    "Simulation",
    "Crime",
    "Co-op",
-   "Management",
    "Multiplayer",
+   "Management",
    "First-Person",
    "Life Sim",
    "Sandbox",
    "Exploration",
    "Economy",
-   "Immersive Sim",
-   "Time Management",
    "Pixel Graphics",
+   "Immersive Sim",
    "3D",
+   "Time Management",
    "Atmospheric",
    "Building",
    "Capitalism",
@@ -245617,6 +245816,33 @@
    "Family Friendly"
   ]
  },
+ "5475450": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475450/ef926671499d817e515fb8a6a137a8783c1f3d80/library_capsule.jpg?t=1795415176",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475450/e70840a65c825bcf877fb0eefeb93e646c71d5cd/header.jpg?t=1795415176",
+  "tags": [
+   "Incremental",
+   "Idler",
+   "Automation",
+   "Job Simulator",
+   "Cats",
+   "Simulation",
+   "Casual",
+   "Female Protagonist",
+   "Crafting",
+   "Shooter",
+   "Physics",
+   "2D",
+   "First-Person",
+   "Voxel",
+   "Narrative",
+   "Cartoony",
+   "Stylized",
+   "Pixel Graphics",
+   "Psychedelic",
+   "Emotional"
+  ]
+ },
  "5475960": {
   "at": "2026-12-05T14:41:34.599409+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475960/2d05f064114821ebbbf505b24ab6949294ae6846/library_capsule.jpg?t=1793908197",
@@ -246881,6 +247107,33 @@
    "Futuristic"
   ]
  },
+ "5551820": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/5b37d7e3ae02c6d6c705267dcaebfa2b76b4eded/library_capsule.jpg?t=1798053658",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/6b77e9e19cb981a87fbaaab5cb8aa6d2bb4bc72e/header_alt_assets_0.jpg?t=1798053658",
+  "tags": [
+   "Simulation",
+   "Incremental",
+   "Co-op",
+   "Automation",
+   "Space Sim",
+   "Job Simulator",
+   "Organizing",
+   "Building",
+   "Multiplayer",
+   "Online Co-Op",
+   "Funny",
+   "First-Person",
+   "Space",
+   "Cute",
+   "3D",
+   "Indie",
+   "Wholesome",
+   "Relaxing",
+   "Management",
+   "Economy"
+  ]
+ },
  "555210": {
   "at": "2026-12-27T12:14:23.781624+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555210/library_600x900.jpg?t=1770948904",
@@ -247966,6 +248219,32 @@
    "Multiplayer",
    "Singleplayer",
    "Funny"
+  ]
+ },
+ "5641330": {
+  "at": "2026-12-30T13:13:01.541241+00:00",
+  "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/b6c4d9725c2cdea9472fcf2c34d7261d0d211756/library_capsule.jpg?t=1798030234",
+  "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1798030234",
+  "tags": [
+   "Action",
+   "Strategy",
+   "MOBA",
+   "Action RTS",
+   "3D",
+   "Top-Down",
+   "Fantasy",
+   "Historical",
+   "Samurai",
+   "PvP",
+   "Combat",
+   "Free to Play",
+   "Indie",
+   "Team-Based",
+   "Co-op",
+   "Multiplayer",
+   "Online Co-Op",
+   "Singleplayer",
+   "Artificial Intelligence"
   ]
  },
  "564160": {
@@ -281573,7 +281852,7 @@
   ]
  },
  "978270": {
-  "at": "2026-11-29T14:49:23.383520+00:00",
+  "at": "2026-12-30T13:13:01.541241+00:00",
   "cap": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978270/library_600x900.jpg?t=1572624746",
   "hdr": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978270/header.jpg?t=1572624746",
   "tags": [
